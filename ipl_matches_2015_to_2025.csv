@@ -1,0 +1,717 @@
+season,match_no,date,city,venue,team1,team2,toss_winner,toss_decision,winner,result_margin,result_type,player_of_match,match_type
+2015,1,2015-04-08,Kolkata,Eden Gardens,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,7,wickets,Morne Morkel,League
+2015,2,2015-04-09,Chennai,M A Chidambaram Stadium,Chennai Super Kings,Delhi Daredevils,Delhi Daredevils,field,Chennai Super Kings,1,runs,Ashish Nehra,League
+2015,3,2015-04-10,Pune,MCA Stadium,Rajasthan Royals,Kings XI Punjab,Kings XI Punjab,field,Rajasthan Royals,26,runs,James Faulkner,League
+2015,4,2015-04-11,Chennai,M A Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Chennai Super Kings,45,runs,Brendon McCullum,League
+2015,5,2015-04-11,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,3,wickets,Chris Gayle,League
+2015,6,2015-04-12,Delhi,Feroz Shah Kotla,Delhi Daredevils,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,3,wickets,Deepak Hooda,League
+2015,7,2015-04-12,Mumbai,Wankhede Stadium,Kings XI Punjab,Mumbai Indians,Mumbai Indians,field,Kings XI Punjab,18,runs,George Bailey,League
+2015,8,2015-04-13,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,8,wickets,David Warner,League
+2015,9,2015-04-14,Ahmedabad,Sardar Patel Stadium,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,Rajasthan Royals,7,wickets,Steve Smith,League
+2015,10,2015-04-15,Pune,MCA Stadium,Kings XI Punjab,Delhi Daredevils,Kings XI Punjab,bat,Delhi Daredevils,5,wickets,Mayank Agarwal,League
+2015,11,2015-04-16,Visakhapatnam,ACA-VDCA Stadium,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,6,wickets,Ajinkya Rahane,League
+2015,12,2015-04-17,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Chennai Super Kings,6,wickets,Ashish Nehra,League
+2015,13,2015-04-18,Visakhapatnam,ACA-VDCA Stadium,Delhi Daredevils,Sunrisers Hyderabad,Delhi Daredevils,bat,Delhi Daredevils,4,runs,JP Duminy,League
+2015,14,2015-04-18,Pune,MCA Stadium,Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,4,wickets,Andre Russell,League
+2015,15,2015-04-19,Ahmedabad,Sardar Patel Stadium,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,Rajasthan Royals,8,wickets,Ajinkya Rahane,League
+2015,16,2015-04-19,Bangalore,M Chinnaswamy Stadium,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Mumbai Indians,18,runs,Harbhajan Singh,League
+2015,17,2015-04-20,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,6,wickets,Umesh Yadav,League
+2015,18,2015-04-21,Ahmedabad,Sardar Patel Stadium,Rajasthan Royals,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,0,super over,Shaun Marsh,League
+2015,19,2015-04-22,Visakhapatnam,ACA-VDCA Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,Sunrisers Hyderabad,16,runs,David Warner,League
+2015,20,2015-04-22,Bangalore,M Chinnaswamy Stadium,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Chennai Super Kings,27,runs,Suresh Raina,League
+2015,21,2015-04-23,Delhi,Feroz Shah Kotla,Delhi Daredevils,Mumbai Indians,Mumbai Indians,field,Delhi Daredevils,37,runs,Shreyas Iyer,League
+2015,22,2015-04-24,Ahmedabad,Sardar Patel Stadium,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,9,wickets,Mitchell Starc,League
+2015,23,2015-04-25,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,Mumbai Indians,20,runs,Lasith Malinga,League
+2015,24,2015-04-25,Chennai,M A Chidambaram Stadium,Chennai Super Kings,Kings XI Punjab,Chennai Super Kings,bat,Chennai Super Kings,97,runs,Brendon McCullum,League
+2015,25,2015-04-26,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,,,No Result,0,no result,,League
+2015,26,2015-04-26,Delhi,Feroz Shah Kotla,Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,10,wickets,Varun Aaron,League
+2015,27,2015-04-27,Mohali,Punjab Cricket Association Stadium,Sunrisers Hyderabad,Kings XI Punjab,Kings XI Punjab,field,Sunrisers Hyderabad,20,runs,Trent Boult,League
+2015,28,2015-04-28,Chennai,M A Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Chennai Super Kings,2,runs,Dwayne Bravo,League
+2015,29,2015-04-29,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,No Result,0,no result,,League
+2015,30,2015-04-30,Kolkata,Eden Gardens,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,7,wickets,Andre Russell,League
+2015,31,2015-05-01,Delhi,Feroz Shah Kotla,Kings XI Punjab,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,9,wickets,Nathan Coulter-Nile,League
+2015,32,2015-05-01,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Mumbai Indians,8,runs,Ambati Rayudu,League
+2015,33,2015-05-02,Bangalore,M Chinnaswamy Stadium,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,7,wickets,Mandeep Singh,League
+2015,34,2015-05-02,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,Sunrisers Hyderabad,22,runs,David Warner,League
+2015,35,2015-05-03,Mohali,Punjab Cricket Association Stadium,Mumbai Indians,Kings XI Punjab,Mumbai Indians,bat,Mumbai Indians,23,runs,Lendl Simmons,League
+2015,36,2015-05-03,Mumbai,Brabourne Stadium,Rajasthan Royals,Delhi Daredevils,Delhi Daredevils,field,Rajasthan Royals,14,runs,Ajinkya Rahane,League
+2015,37,2015-05-04,Chennai,M A Chidambaram Stadium,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,Chennai Super Kings,24,runs,Suresh Raina,League
+2015,38,2015-05-04,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kolkata Knight Riders,35,runs,Umesh Yadav,League
+2015,39,2015-05-05,Mumbai,Wankhede Stadium,Delhi Daredevils,Mumbai Indians,Delhi Daredevils,bat,Mumbai Indians,5,wickets,Harbhajan Singh,League
+2015,40,2015-05-06,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,field,Royal Challengers Bangalore,138,runs,Chris Gayle,League
+2015,41,2015-05-07,Mumbai,Brabourne Stadium,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Sunrisers Hyderabad,7,runs,Eoin Morgan,League
+2015,42,2015-05-07,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders,bat,Kolkata Knight Riders,13,runs,Piyush Chawla,League
+2015,43,2015-05-08,Chennai,M A Chidambaram Stadium,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,Mumbai Indians,6,wickets,Hardik Pandya,League
+2015,44,2015-05-09,Kolkata,Eden Gardens,Kings XI Punjab,Kolkata Knight Riders,Kings XI Punjab,bat,Kolkata Knight Riders,1,wickets,Andre Russell,League
+2015,45,2015-05-09,Raipur,Chhattisgarh International Cricket Stadium,Sunrisers Hyderabad,Delhi Daredevils,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,6,runs,Moises Henriques,League
+2015,46,2015-05-10,Mumbai,Wankhede Stadium,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,39,runs,AB de Villiers,League
+2015,47,2015-05-10,Chennai,M A Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,Chennai Super Kings,12,runs,Ravindra Jadeja,League
+2015,48,2015-05-11,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Kings XI Punjab,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,5,runs,David Warner,League
+2015,49,2015-05-12,Raipur,Chhattisgarh International Cricket Stadium,Chennai Super Kings,Delhi Daredevils,Chennai Super Kings,bat,Delhi Daredevils,6,wickets,Zaheer Khan,League
+2015,50,2015-05-13,Mohali,Punjab Cricket Association Stadium,Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kings XI Punjab,22,runs,Axar Patel,League
+2015,51,2015-05-14,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Mumbai Indians,5,runs,Hardik Pandya,League
+2015,52,2015-05-15,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,Royal Challengers Bangalore,6,wickets,Virat Kohli,League
+2015,53,2015-05-16,Chennai,M A Chidambaram Stadium,Chennai Super Kings,Kings XI Punjab,Chennai Super Kings,bat,Chennai Super Kings,7,wickets,Brendon McCullum,League
+2015,54,2015-05-16,Ahmedabad,Sardar Patel Stadium,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,Rajasthan Royals,9,wickets,Steve Smith,League
+2015,55,2015-05-17,Delhi,Feroz Shah Kotla,Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore,field,No Result,0,no result,,League
+2015,56,2015-05-18,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,Mumbai Indians,9,wickets,Hardik Pandya,League
+2015,57,2015-05-19,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Mumbai Indians,25,runs,Rohit Sharma,Qualifier 1
+2015,58,2015-05-20,Pune,Maharashtra Cricket Association Stadium,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,7,wickets,Virat Kohli,Eliminator
+2015,59,2015-05-22,Ranchi,JSCA International Cricket Stadium,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,Chennai Super Kings,6,wickets,Faf du Plessis,Qualifier 2
+2015,60,2015-05-24,Kolkata,Eden Gardens,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Mumbai Indians,41,runs,Rohit Sharma,Final
+2016,1,2016-04-09,Mumbai,Wankhede Stadium,Mumbai Indians,Rising Pune Supergiants,Mumbai Indians,bat,Rising Pune Supergiants,9,wickets,Ajinkya Rahane,League
+2016,2,2016-04-10,Kolkata,Eden Gardens,Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,9,wickets,Andre Russell,League
+2016,3,2016-04-11,Mohali,PCA IS Bindra Stadium,Kings XI Punjab,Gujarat Lions,Gujarat Lions,field,Gujarat Lions,5,wickets,Aaron Finch,League
+2016,4,2016-04-12,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Royal Challengers Bangalore,45,runs,AB de Villiers,League
+2016,5,2016-04-13,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,6,wickets,Rohit Sharma,League
+2016,6,2016-04-14,Rajkot,Saurashtra Cricket Association Stadium,Rising Pune Supergiants,Gujarat Lions,Rising Pune Supergiants,bat,Gujarat Lions,7,wickets,Aaron Finch,League
+2016,7,2016-04-15,Delhi,Feroz Shah Kotla,Kings XI Punjab,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,8,wickets,Amit Mishra,League
+2016,8,2016-04-16,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Kolkata Knight Riders,8,wickets,Gautam Gambhir,League
+2016,9,2016-04-16,Mumbai,Wankhede Stadium,Mumbai Indians,Gujarat Lions,Gujarat Lions,field,Gujarat Lions,3,wickets,Aaron Finch,League
+2016,10,2016-04-17,Mohali,PCA IS Bindra Stadium,Rising Pune Supergiants,Kings XI Punjab,Rising Pune Supergiants,bat,Kings XI Punjab,6,wickets,Manan Vohra,League
+2016,11,2016-04-17,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,7,wickets,Quinton de Kock,League
+2016,12,2016-04-18,Hyderabad,Rajiv Gandhi International Cricket Stadium,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,7,wickets,David Warner,League
+2016,13,2016-04-19,Mohali,PCA IS Bindra Stadium,Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,6,wickets,Robin Uthappa,League
+2016,14,2016-04-20,Mumbai,Wankhede Stadium,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,6,wickets,Rohit Sharma,League
+2016,15,2016-04-21,Rajkot,Saurashtra Cricket Association Stadium,Gujarat Lions,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,10,wickets,Bhuvneshwar Kumar,League
+2016,16,2016-04-22,Pune,Maharashtra Cricket Association Stadium,Royal Challengers Bangalore,Rising Pune Supergiants,Rising Pune Supergiants,field,Royal Challengers Bangalore,13,runs,AB de Villiers,League
+2016,17,2016-04-23,Delhi,Feroz Shah Kotla,Delhi Daredevils,Mumbai Indians,Mumbai Indians,field,Delhi Daredevils,10,runs,Sanju Samson,League
+2016,18,2016-04-23,Hyderabad,Rajiv Gandhi International Cricket Stadium,Kings XI Punjab,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,5,wickets,Mustafizur Rahman,League
+2016,19,2016-04-24,Rajkot,Saurashtra Cricket Association Stadium,Royal Challengers Bangalore,Gujarat Lions,Royal Challengers Bangalore,bat,Gujarat Lions,6,wickets,Virat Kohli,League
+2016,20,2016-04-24,Pune,Maharashtra Cricket Association Stadium,Rising Pune Supergiants,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,2,wickets,Suryakumar Yadav,League
+2016,21,2016-04-25,Mohali,PCA IS Bindra Stadium,Mumbai Indians,Kings XI Punjab,Kings XI Punjab,field,Mumbai Indians,25,runs,Parthiv Patel,League
+2016,22,2016-04-26,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Rising Pune Supergiants,Rising Pune Supergiants,field,Rising Pune Supergiants,34,runs,Ashok Dinda,League
+2016,23,2016-04-27,Delhi,Feroz Shah Kotla,Gujarat Lions,Delhi Daredevils,Delhi Daredevils,field,Gujarat Lions,1,runs,Chris Morris,League
+2016,24,2016-04-28,Mumbai,Wankhede Stadium,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,6,wickets,Rohit Sharma,League
+2016,25,2016-04-29,Pune,Maharashtra Cricket Association Stadium,Rising Pune Supergiants,Gujarat Lions,Gujarat Lions,field,Gujarat Lions,3,wickets,Dwayne Smith,League
+2016,26,2016-04-30,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders,field,Delhi Daredevils,27,runs,Carlos Brathwaite,League
+2016,27,2016-04-30,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Sunrisers Hyderabad,15,runs,David Warner,League
+2016,28,2016-05-01,Rajkot,Saurashtra Cricket Association Stadium,Kings XI Punjab,Gujarat Lions,Gujarat Lions,field,Kings XI Punjab,23,runs,Axar Patel,League
+2016,29,2016-05-01,Pune,Maharashtra Cricket Association Stadium,Rising Pune Supergiants,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,8,wickets,Rohit Sharma,League
+2016,30,2016-05-02,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,5,wickets,Andre Russell,League
+2016,31,2016-05-03,Rajkot,Saurashtra Cricket Association Stadium,Gujarat Lions,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,8,wickets,Rishabh Pant,League
+2016,32,2016-05-04,Kolkata,Eden Gardens,Kolkata Knight Riders,Kings XI Punjab,Kings XI Punjab,field,Kolkata Knight Riders,7,runs,Andre Russell,League
+2016,33,2016-05-05,Delhi,Feroz Shah Kotla,Delhi Daredevils,Rising Pune Supergiants,Rising Pune Supergiants,field,Rising Pune Supergiants,7,wickets,Ajinkya Rahane,League
+2016,34,2016-05-06,Hyderabad,Rajiv Gandhi International Cricket Stadium,Gujarat Lions,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,5,wickets,Bhuvneshwar Kumar,League
+2016,35,2016-05-07,Bangalore,M Chinnaswamy Stadium,Rising Pune Supergiants,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,7,wickets,Virat Kohli,League
+2016,36,2016-05-07,Mohali,PCA IS Bindra Stadium,Kings XI Punjab,Delhi Daredevils,Delhi Daredevils,field,Kings XI Punjab,9,runs,Marcus Stoinis,League
+2016,37,2016-05-08,Visakhapatnam,ACA-VDCA Stadium,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Sunrisers Hyderabad,85,runs,Ashish Nehra,League
+2016,38,2016-05-08,Kolkata,Eden Gardens,Kolkata Knight Riders,Gujarat Lions,Gujarat Lions,field,Gujarat Lions,5,wickets,Praveen Kumar,League
+2016,39,2016-05-09,Mohali,PCA IS Bindra Stadium,Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,field,Royal Challengers Bangalore,1,runs,Shane Watson,League
+2016,40,2016-05-10,Visakhapatnam,ACA-VDCA Stadium,Sunrisers Hyderabad,Rising Pune Supergiants,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,4,runs,Adam Zampa,League
+2016,41,2016-05-11,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,6,wickets,Varun Aaron,League
+2016,42,2016-05-12,Delhi,Feroz Shah Kotla,Delhi Daredevils,Sunrisers Hyderabad,Delhi Daredevils,field,Delhi Daredevils,7,wickets,Karun Nair,League
+2016,43,2016-05-13,Visakhapatnam,ACA-VDCA Stadium,Kings XI Punjab,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,7,wickets,Jasprit Bumrah,League
+2016,44,2016-05-14,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Gujarat Lions,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,144,runs,Virat Kohli,League
+2016,45,2016-05-15,Visakhapatnam,ACA-VDCA Stadium,Kolkata Knight Riders,Rising Pune Supergiants,Kolkata Knight Riders,field,Kolkata Knight Riders,8,wickets,Andre Russell,League
+2016,46,2016-05-16,Hyderabad,Rajiv Gandhi International Cricket Stadium,Kings XI Punjab,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,7,wickets,Mustafizur Rahman,League
+2016,47,2016-05-17,Visakhapatnam,ACA-VDCA Stadium,Mumbai Indians,Delhi Daredevils,Delhi Daredevils,field,Mumbai Indians,80,runs,Harbhajan Singh,League
+2016,48,2016-05-18,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,Royal Challengers Bangalore,9,wickets,Virat Kohli,League
+2016,49,2016-05-19,Visakhapatnam,ACA-VDCA Stadium,Rising Pune Supergiants,Delhi Daredevils,Delhi Daredevils,field,Rising Pune Supergiants,19,runs,Saurabh Tiwary,League
+2016,50,2016-05-20,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,field,Royal Challengers Bangalore,82,runs,Virat Kohli,League
+2016,51,2016-05-21,Kanpur,Green Park Stadium,Gujarat Lions,Kolkata Knight Riders,Gujarat Lions,field,Gujarat Lions,6,wickets,Aaron Finch,League
+2016,52,2016-05-22,Delhi,Feroz Shah Kotla,Delhi Daredevils,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Delhi Daredevils,6,wickets,Karun Nair,League
+2016,53,2016-05-23,Visakhapatnam,ACA-VDCA Stadium,Rising Pune Supergiants,Kings XI Punjab,Kings XI Punjab,field,Rising Pune Supergiants,4,wickets,Steve Smith,League
+2016,54,2016-05-24,Kanpur,Green Park Stadium,Gujarat Lions,Mumbai Indians,Mumbai Indians,field,Gujarat Lions,6,wickets,Aaron Finch,League
+2016,55,2016-05-25,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kolkata Knight Riders,22,runs,Gautam Gambhir,League
+2016,56,2016-05-26,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Daredevils,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,7,wickets,Virat Kohli,League
+2016,57,2016-05-27,Bangalore,M Chinnaswamy Stadium,Gujarat Lions,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,4,wickets,Virat Kohli,Qualifier 1
+2016,58,2016-05-25,Delhi,Feroz Shah Kotla,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,7,wickets,Ben Cutting,Eliminator
+2016,59,2016-05-27,Delhi,Feroz Shah Kotla,Gujarat Lions,Sunrisers Hyderabad,Gujarat Lions,bat,Sunrisers Hyderabad,4,wickets,David Warner,Qualifier 2
+2016,60,2016-05-29,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,8,runs,Ben Cutting,Final
+2017,1,2017-04-05,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Sunrisers Hyderabad,35,runs,Yuvraj Singh,League
+2017,2,2017-04-06,Pune,Maharashtra Cricket Association Stadium,Mumbai Indians,Rising Pune Supergiant,Rising Pune Supergiant,field,Rising Pune Supergiant,7,wickets,Steve Smith,League
+2017,3,2017-04-07,Rajkot,Saurashtra Cricket Association Stadium,Gujarat Lions,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,10,wickets,Chris Lynn,League
+2017,4,2017-04-08,Indore,Holkar Stadium,Rising Pune Supergiant,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,6,wickets,Glenn Maxwell,League
+2017,5,2017-04-08,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Daredevils,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,15,runs,Kedar Jadhav,League
+2017,6,2017-04-09,Hyderabad,Rajiv Gandhi International Cricket Stadium,Gujarat Lions,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,9,wickets,Rashid Khan,League
+2017,7,2017-04-09,Mumbai,Wankhede Stadium,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,4,wickets,Nitish Rana,League
+2017,8,2017-04-10,Indore,Holkar Stadium,Royal Challengers Bangalore,Kings XI Punjab,Royal Challengers Bangalore,bat,Kings XI Punjab,8,wickets,Axar Patel,League
+2017,9,2017-04-11,Pune,Maharashtra Cricket Association Stadium,Delhi Daredevils,Rising Pune Supergiant,Rising Pune Supergiant,field,Delhi Daredevils,97,runs,Sanju Samson,League
+2017,10,2017-04-12,Mumbai,Wankhede Stadium,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,4,wickets,Jasprit Bumrah,League
+2017,11,2017-04-13,Kolkata,Eden Gardens,Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,8,wickets,Sunil Narine,League
+2017,12,2017-04-14,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,4,wickets,Kieron Pollard,League
+2017,13,2017-04-14,Rajkot,Saurashtra Cricket Association Stadium,Rising Pune Supergiant,Gujarat Lions,Gujarat Lions,field,Gujarat Lions,7,wickets,Andrew Tye,League
+2017,14,2017-04-15,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kolkata Knight Riders,17,runs,Robin Uthappa,League
+2017,15,2017-04-15,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kings XI Punjab,Delhi Daredevils,bat,Delhi Daredevils,51,runs,Corey Anderson,League
+2017,16,2017-04-16,Mumbai,Wankhede Stadium,Gujarat Lions,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,6,wickets,Nitish Rana,League
+2017,17,2017-04-16,Bangalore,M Chinnaswamy Stadium,Rising Pune Supergiant,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Rising Pune Supergiant,27,runs,Ben Stokes,League
+2017,18,2017-04-17,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kolkata Knight Riders,Delhi Daredevils,bat,Kolkata Knight Riders,4,wickets,Nathan Coulter-Nile,League
+2017,19,2017-04-17,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Kings XI Punjab,Kings XI Punjab,field,Sunrisers Hyderabad,5,runs,Bhuvneshwar Kumar,League
+2017,20,2017-04-18,Rajkot,Saurashtra Cricket Association Stadium,Royal Challengers Bangalore,Gujarat Lions,Gujarat Lions,field,Royal Challengers Bangalore,21,runs,Chris Gayle,League
+2017,21,2017-04-19,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Delhi Daredevils,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,15,runs,Kane Williamson,League
+2017,22,2017-04-20,Indore,Holkar Stadium,Kings XI Punjab,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,8,wickets,Jos Buttler,League
+2017,23,2017-04-21,Kolkata,Eden Gardens,Kolkata Knight Riders,Gujarat Lions,Gujarat Lions,field,Gujarat Lions,4,wickets,Suresh Raina,League
+2017,24,2017-04-22,Pune,Maharashtra Cricket Association Stadium,Sunrisers Hyderabad,Rising Pune Supergiant,Rising Pune Supergiant,field,Rising Pune Supergiant,6,wickets,MS Dhoni,League
+2017,25,2017-04-22,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Daredevils,Delhi Daredevils,field,Mumbai Indians,14,runs,Mitchell McClenaghan,League
+2017,26,2017-04-23,Rajkot,Saurashtra Cricket Association Stadium,Kings XI Punjab,Gujarat Lions,Gujarat Lions,field,Kings XI Punjab,26,runs,Hashim Amla,League
+2017,27,2017-04-23,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kolkata Knight Riders,82,runs,Nathan Coulter-Nile,League
+2017,28,2017-04-24,Mumbai,Wankhede Stadium,Rising Pune Supergiant,Mumbai Indians,Mumbai Indians,field,Rising Pune Supergiant,3,runs,Ben Stokes,League
+2017,29,2017-04-25,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,,,No Result,0,no result,,League
+2017,30,2017-04-26,Pune,Maharashtra Cricket Association Stadium,Rising Pune Supergiant,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,7,wickets,Robin Uthappa,League
+2017,31,2017-04-27,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Gujarat Lions,Gujarat Lions,field,Gujarat Lions,7,wickets,Andrew Tye,League
+2017,32,2017-04-28,Kolkata,Eden Gardens,Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,7,wickets,Gautam Gambhir,League
+2017,33,2017-04-28,Mohali,Punjab Cricket Association IS Bindra Stadium,Sunrisers Hyderabad,Kings XI Punjab,Kings XI Punjab,field,Sunrisers Hyderabad,26,runs,Rashid Khan,League
+2017,34,2017-04-29,Pune,Maharashtra Cricket Association Stadium,Rising Pune Supergiant,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Rising Pune Supergiant,61,runs,Lockie Ferguson,League
+2017,35,2017-04-29,Rajkot,Saurashtra Cricket Association Stadium,Gujarat Lions,Mumbai Indians,Gujarat Lions,bat,Mumbai Indians,0,super over,Krunal Pandya,League
+2017,36,2017-04-30,Mohali,Punjab Cricket Association IS Bindra Stadium,Delhi Daredevils,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,10,wickets,Sandeep Sharma,League
+2017,37,2017-04-30,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,Sunrisers Hyderabad,48,runs,David Warner,League
+2017,38,2017-05-01,Mumbai,Wankhede Stadium,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,Mumbai Indians,5,wickets,Rohit Sharma,League
+2017,39,2017-05-01,Pune,Maharashtra Cricket Association Stadium,Gujarat Lions,Rising Pune Supergiant,Rising Pune Supergiant,field,Rising Pune Supergiant,5,wickets,Ben Stokes,League
+2017,40,2017-05-02,Delhi,Feroz Shah Kotla,Sunrisers Hyderabad,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,6,wickets,Mohammed Shami,League
+2017,41,2017-05-03,Kolkata,Eden Gardens,Kolkata Knight Riders,Rising Pune Supergiant,Rising Pune Supergiant,field,Rising Pune Supergiant,4,wickets,Rahul Tripathi,League
+2017,42,2017-05-04,Delhi,Feroz Shah Kotla,Gujarat Lions,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,7,wickets,Rishabh Pant,League
+2017,43,2017-05-05,Bangalore,M Chinnaswamy Stadium,Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kings XI Punjab,19,runs,Sandeep Sharma,League
+2017,44,2017-05-06,Hyderabad,Rajiv Gandhi International Cricket Stadium,Rising Pune Supergiant,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Rising Pune Supergiant,12,runs,Jaydev Unadkat,League
+2017,45,2017-05-06,Delhi,Feroz Shah Kotla,Mumbai Indians,Delhi Daredevils,Delhi Daredevils,field,Mumbai Indians,146,runs,Lendl Simmons,League
+2017,46,2017-05-07,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,6,wickets,Sunil Narine,League
+2017,47,2017-05-07,Mohali,Punjab Cricket Association IS Bindra Stadium,Kings XI Punjab,Gujarat Lions,Gujarat Lions,field,Gujarat Lions,6,wickets,Dwayne Smith,League
+2017,48,2017-05-08,Hyderabad,Rajiv Gandhi International Cricket Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,Sunrisers Hyderabad,7,wickets,Shikhar Dhawan,League
+2017,49,2017-05-09,Mohali,Punjab Cricket Association IS Bindra Stadium,Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,field,Kings XI Punjab,14,runs,Axar Patel,League
+2017,50,2017-05-09,Delhi,Feroz Shah Kotla,Delhi Daredevils,Gujarat Lions,Gujarat Lions,field,Delhi Daredevils,2,wickets,Gautam Gambhir,League
+2017,51,2017-05-10,Pune,Maharashtra Cricket Association Stadium,Rising Pune Supergiant,Kings XI Punjab,Rising Pune Supergiant,bat,Rising Pune Supergiant,9,wickets,Ajinkya Rahane,League
+2017,52,2017-05-10,Delhi,Feroz Shah Kotla,Delhi Daredevils,Rising Pune Supergiant,Rising Pune Supergiant,field,Delhi Daredevils,7,runs,Corey Anderson,League
+2017,53,2017-05-11,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Gujarat Lions,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,8,wickets,Kane Williamson,League
+2017,54,2017-05-12,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Mumbai Indians,9,runs,Hardik Pandya,League
+2017,55,2017-05-12,Pune,Maharashtra Cricket Association Stadium,Rising Pune Supergiant,Kings XI Punjab,Rising Pune Supergiant,bat,Rising Pune Supergiant,9,wickets,MS Dhoni,League
+2017,56,2017-05-14,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Daredevils,Royal Challengers Bangalore,bat,Delhi Daredevils,10,runs,Corey Anderson,League
+2017,57,2017-05-16,Mumbai,Wankhede Stadium,Mumbai Indians,Rising Pune Supergiant,Mumbai Indians,bat,Rising Pune Supergiant,4,wickets,Ben Stokes,Qualifier 1
+2017,58,2017-05-17,Bangalore,M Chinnaswamy Stadium,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,Sunrisers Hyderabad,6,wickets,David Warner,Eliminator
+2017,59,2017-05-19,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Mumbai Indians,6,wickets,Krunal Pandya,Qualifier 2
+2017,60,2017-05-21,Hyderabad,Rajiv Gandhi International Cricket Stadium,Mumbai Indians,Rising Pune Supergiant,Rising Pune Supergiant,bat,Mumbai Indians,1,runs,Krunal Pandya,Final
+2018,1,2018-04-07,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,1,wickets,Dwayne Bravo,League
+2018,2,2018-04-08,Mohali,Punjab Cricket Association Stadium,Delhi Daredevils,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,6,wickets,KL Rahul,League
+2018,3,2018-04-08,Kolkata,Eden Gardens,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,4,wickets,Sunil Narine,League
+2018,4,2018-04-09,Hyderabad,Rajiv Gandhi International Cricket Stadium,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,9,wickets,Shikhar Dhawan,League
+2018,5,2018-04-10,Chennai,M A Chidambaram Stadium,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,5,wickets,Sam Billings,League
+2018,6,2018-04-11,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Daredevils,Delhi Daredevils,field,Rajasthan Royals,10,runs,Sanju Samson,League
+2018,7,2018-04-12,Hyderabad,Rajiv Gandhi International Cricket Stadium,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,1,wickets,Rashid Khan,League
+2018,8,2018-04-13,Bangalore,M Chinnaswamy Stadium,Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,4,wickets,Umesh Yadav,League
+2018,9,2018-04-14,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,7,wickets,Jason Roy,League
+2018,10,2018-04-14,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,5,wickets,Billy Stanlake,League
+2018,11,2018-04-15,Bangalore,M Chinnaswamy Stadium,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Rajasthan Royals,19,runs,Sanju Samson,League
+2018,12,2018-04-15,Mohali,Punjab Cricket Association Stadium,Kings XI Punjab,Chennai Super Kings,Chennai Super Kings,field,Kings XI Punjab,4,runs,Chris Gayle,League
+2018,13,2018-04-16,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Daredevils,Delhi Daredevils,field,Kolkata Knight Riders,71,runs,Nitish Rana,League
+2018,14,2018-04-17,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Mumbai Indians,46,runs,Rohit Sharma,League
+2018,15,2018-04-18,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,7,wickets,Nitish Rana,League
+2018,16,2018-04-19,Mohali,Punjab Cricket Association Stadium,Kings XI Punjab,Sunrisers Hyderabad,Kings XI Punjab,bat,Kings XI Punjab,15,runs,Chris Gayle,League
+2018,17,2018-04-20,Pune,Maharashtra Cricket Association Stadium,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Chennai Super Kings,64,runs,Shane Watson,League
+2018,18,2018-04-21,Kolkata,Eden Gardens,Kolkata Knight Riders,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,9,wickets,KL Rahul,League
+2018,19,2018-04-21,Bangalore,M Chinnaswamy Stadium,Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,6,wickets,AB de Villiers,League
+2018,20,2018-04-22,Hyderabad,Rajiv Gandhi International Cricket Stadium,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Chennai Super Kings,4,runs,Ambati Rayudu,League
+2018,21,2018-04-22,Jaipur,Sawai Mansingh Stadium,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,Rajasthan Royals,3,wickets,Jofra Archer,League
+2018,22,2018-04-23,Delhi,Feroz Shah Kotla,Kings XI Punjab,Delhi Daredevils,Delhi Daredevils,field,Kings XI Punjab,4,runs,Ankit Rajpoot,League
+2018,23,2018-04-24,Mumbai,Wankhede Stadium,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Sunrisers Hyderabad,31,runs,Rashid Khan,League
+2018,24,2018-04-25,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,5,wickets,MS Dhoni,League
+2018,25,2018-04-26,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Kings XI Punjab,Kings XI Punjab,field,Sunrisers Hyderabad,13,runs,Ankit Rajpoot,League
+2018,26,2018-04-27,Delhi,Feroz Shah Kotla,Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders,field,Delhi Daredevils,55,runs,Shreyas Iyer,League
+2018,27,2018-04-28,Pune,Maharashtra Cricket Association Stadium,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,8,wickets,Rohit Sharma,League
+2018,28,2018-04-29,Jaipur,Sawai Mansingh Stadium,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,11,runs,Kane Williamson,League
+2018,29,2018-04-29,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,6,wickets,Chris Lynn,League
+2018,30,2018-04-30,Pune,Maharashtra Cricket Association Stadium,Chennai Super Kings,Delhi Daredevils,Delhi Daredevils,field,Chennai Super Kings,13,runs,Shane Watson,League
+2018,31,2018-05-01,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Royal Challengers Bangalore,14,runs,Tim Southee,League
+2018,32,2018-05-02,Delhi,Feroz Shah Kotla,Delhi Daredevils,Rajasthan Royals,Rajasthan Royals,field,Delhi Daredevils,4,runs,Rishabh Pant,League
+2018,33,2018-05-03,Kolkata,Eden Gardens,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,6,wickets,Sunil Narine,League
+2018,34,2018-05-04,Indore,Holkar Cricket Stadium,Kings XI Punjab,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,6,wickets,Suryakumar Yadav,League
+2018,35,2018-05-05,Pune,Maharashtra Cricket Association Stadium,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,6,wickets,Ravindra Jadeja,League
+2018,36,2018-05-05,Hyderabad,Rajiv Gandhi International Cricket Stadium,Delhi Daredevils,Sunrisers Hyderabad,Delhi Daredevils,bat,Sunrisers Hyderabad,7,wickets,Rashid Khan,League
+2018,37,2018-05-06,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Mumbai Indians,13,runs,Hardik Pandya,League
+2018,38,2018-05-06,Indore,Holkar Cricket Stadium,Rajasthan Royals,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,6,wickets,Mujeeb Ur Rahman,League
+2018,39,2018-05-07,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Sunrisers Hyderabad,5,runs,Kane Williamson,League
+2018,40,2018-05-08,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kings XI Punjab,Rajasthan Royals,bat,Rajasthan Royals,15,runs,Jos Buttler,League
+2018,41,2018-05-09,Kolkata,Eden Gardens,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Mumbai Indians,102,runs,Ishan Kishan,League
+2018,42,2018-05-10,Delhi,Feroz Shah Kotla,Delhi Daredevils,Sunrisers Hyderabad,Delhi Daredevils,bat,Sunrisers Hyderabad,9,wickets,Shikhar Dhawan,League
+2018,43,2018-05-11,Jaipur,Sawai Mansingh Stadium,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,Rajasthan Royals,4,wickets,Jos Buttler,League
+2018,44,2018-05-12,Indore,Holkar Cricket Stadium,Kolkata Knight Riders,Kings XI Punjab,Kings XI Punjab,field,Kolkata Knight Riders,31,runs,Sunil Narine,League
+2018,45,2018-05-12,Delhi,Feroz Shah Kotla,Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,5,wickets,AB de Villiers,League
+2018,46,2018-05-13,Pune,Maharashtra Cricket Association Stadium,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Chennai Super Kings,8,wickets,Suresh Raina,League
+2018,47,2018-05-14,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,Rajasthan Royals,5,wickets,Ben Laughlin,League
+2018,48,2018-05-14,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,bat,Royal Challengers Bangalore,10,wickets,Harshal Patel,League
+2018,49,2018-05-15,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,Kolkata Knight Riders,7,wickets,Sunil Narine,League
+2018,50,2018-05-15,Indore,Holkar Cricket Stadium,Kings XI Punjab,Mumbai Indians,Kings XI Punjab,bat,Mumbai Indians,3,runs,Hardik Pandya,League
+2018,51,2018-05-16,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Sunrisers Hyderabad,14,runs,Yusuf Pathan,League
+2018,52,2018-05-16,Pune,Maharashtra Cricket Association Stadium,Chennai Super Kings,Delhi Daredevils,Delhi Daredevils,field,Chennai Super Kings,5,wickets,Ambati Rayudu,League
+2018,53,2018-05-17,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Rajasthan Royals,30,runs,Sanju Samson,League
+2018,54,2018-05-17,Kolkata,Eden Gardens,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,Sunrisers Hyderabad,5,wickets,Kane Williamson,League
+2018,55,2018-05-18,Delhi,Feroz Shah Kotla,Delhi Daredevils,Mumbai Indians,Delhi Daredevils,field,Mumbai Indians,6,wickets,Rohit Sharma,League
+2018,56,2018-05-19,Pune,Maharashtra Cricket Association Stadium,Chennai Super Kings,Kings XI Punjab,Chennai Super Kings,field,Chennai Super Kings,5,wickets,MS Dhoni,League
+2018,57,2018-05-22,Mumbai,Wankhede Stadium,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,Sunrisers Hyderabad,2,runs,Kane Williamson,Qualifier 1
+2018,58,2018-05-23,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,Kolkata Knight Riders,25,runs,Sunil Narine,Eliminator
+2018,59,2018-05-25,Mumbai,Wankhede Stadium,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Chennai Super Kings,2,wickets,Faf du Plessis,Qualifier 2
+2018,60,2018-05-27,Mumbai,Wankhede Stadium,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Chennai Super Kings,8,wickets,Shane Watson,Final
+2019,1,2019-03-23,Chennai,M A Chidambaram Stadium,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,7,wickets,Harbhajan Singh,League
+2019,2,2019-03-24,Kolkata,Eden Gardens,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,6,wickets,Andre Russell,League
+2019,3,2019-03-24,Mumbai,Wankhede Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,Delhi Capitals,37,runs,Rishabh Pant,League
+2019,4,2019-03-25,Jaipur,Sawai Mansingh Stadium,Kings XI Punjab,Rajasthan Royals,Rajasthan Royals,field,Kings XI Punjab,14,runs,Chris Gayle,League
+2019,5,2019-03-26,Delhi,Feroz Shah Kotla,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,Chennai Super Kings,6,wickets,Shane Watson,League
+2019,6,2019-03-27,Kolkata,Eden Gardens,Kolkata Knight Riders,Kings XI Punjab,Kings XI Punjab,field,Kolkata Knight Riders,28,runs,Andre Russell,League
+2019,7,2019-03-28,Bangalore,M Chinnaswamy Stadium,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Mumbai Indians,6,runs,Jasprit Bumrah,League
+2019,8,2019-03-29,Hyderabad,Rajiv Gandhi International Cricket Stadium,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,Sunrisers Hyderabad,5,wickets,Rashid Khan,League
+2019,9,2019-03-30,Mohali,Punjab Cricket Association IS Bindra Stadium,Mumbai Indians,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,8,wickets,Mayank Agarwal,League
+2019,10,2019-03-30,Delhi,Feroz Shah Kotla,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,0,super over,Prithvi Shaw,League
+2019,11,2019-03-31,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Sunrisers Hyderabad,118,runs,Jonny Bairstow,League
+2019,12,2019-03-31,Chennai,M A Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Chennai Super Kings,8,runs,MS Dhoni,League
+2019,13,2019-04-01,Mohali,Punjab Cricket Association IS Bindra Stadium,Kings XI Punjab,Delhi Capitals,Delhi Capitals,field,Kings XI Punjab,14,runs,Sam Curran,League
+2019,14,2019-04-02,Jaipur,Sawai Mansingh Stadium,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,7,wickets,Shreyas Gopal,League
+2019,15,2019-04-03,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Mumbai Indians,37,runs,Hardik Pandya,League
+2019,16,2019-04-04,Delhi,Feroz Shah Kotla,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,5,wickets,Jonny Bairstow,League
+2019,17,2019-04-05,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,5,wickets,Andre Russell,League
+2019,18,2019-04-06,Chennai,M A Chidambaram Stadium,Chennai Super Kings,Kings XI Punjab,Chennai Super Kings,bat,Chennai Super Kings,22,runs,Harbhajan Singh,League
+2019,19,2019-04-06,Hyderabad,Rajiv Gandhi International Cricket Stadium,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Mumbai Indians,40,runs,Alzarri Joseph,League
+2019,20,2019-04-07,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,4,wickets,Kagiso Rabada,League
+2019,21,2019-04-07,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,8,wickets,Harry Gurney,League
+2019,22,2019-04-08,Mohali,Punjab Cricket Association IS Bindra Stadium,Sunrisers Hyderabad,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,6,wickets,KL Rahul,League
+2019,23,2019-04-09,Chennai,M A Chidambaram Stadium,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,7,wickets,Deepak Chahar,League
+2019,24,2019-04-10,Mumbai,Wankhede Stadium,Kings XI Punjab,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,3,wickets,Kieron Pollard,League
+2019,25,2019-04-11,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,4,wickets,MS Dhoni,League
+2019,26,2019-04-12,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,7,wickets,Shikhar Dhawan,League
+2019,27,2019-04-13,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,4,wickets,Jos Buttler,League
+2019,28,2019-04-13,Mohali,Punjab Cricket Association IS Bindra Stadium,Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,8,wickets,AB de Villiers,League
+2019,29,2019-04-14,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,5,wickets,Imran Tahir,League
+2019,30,2019-04-14,Hyderabad,Rajiv Gandhi International Cricket Stadium,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Delhi Capitals,39,runs,Keemo Paul,League
+2019,31,2019-04-15,Mumbai,Wankhede Stadium,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,5,wickets,Lasith Malinga,League
+2019,32,2019-04-16,Mohali,Punjab Cricket Association IS Bindra Stadium,Kings XI Punjab,Rajasthan Royals,Rajasthan Royals,field,Kings XI Punjab,12,runs,Ravichandran Ashwin,League
+2019,33,2019-04-17,Hyderabad,Rajiv Gandhi International Cricket Stadium,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Sunrisers Hyderabad,6,wickets,David Warner,League
+2019,34,2019-04-18,Delhi,Feroz Shah Kotla,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,Mumbai Indians,40,runs,Hardik Pandya,League
+2019,35,2019-04-19,Kolkata,Eden Gardens,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,Royal Challengers Bangalore,10,runs,Virat Kohli,League
+2019,36,2019-04-20,Jaipur,Sawai Mansingh Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,5,wickets,Steve Smith,League
+2019,37,2019-04-20,Delhi,Feroz Shah Kotla,Kings XI Punjab,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,5,wickets,Shreyas Iyer,League
+2019,38,2019-04-21,Hyderabad,Rajiv Gandhi International Cricket Stadium,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,9,wickets,Khaleel Ahmed,League
+2019,39,2019-04-21,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Royal Challengers Bangalore,1,runs,Parthiv Patel,League
+2019,40,2019-04-23,Chennai,M A Chidambaram Stadium,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,6,wickets,Shane Watson,League
+2019,41,2019-04-24,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,field,Royal Challengers Bangalore,17,runs,AB de Villiers,League
+2019,42,2019-04-25,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,3,wickets,Varun Aaron,League
+2019,43,2019-04-26,Chennai,M A Chidambaram Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Mumbai Indians,46,runs,Rohit Sharma,League
+2019,44,2019-04-27,Jaipur,Sawai Mansingh Stadium,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,7,wickets,Jaydev Unadkat,League
+2019,45,2019-04-28,Delhi,Feroz Shah Kotla,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,Delhi Capitals,16,runs,Shikhar Dhawan,League
+2019,46,2019-04-28,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Kolkata Knight Riders,34,runs,Andre Russell,League
+2019,47,2019-04-29,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Kings XI Punjab,Kings XI Punjab,field,Sunrisers Hyderabad,45,runs,David Warner,League
+2019,48,2019-04-30,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,No Result,0,no result,,League
+2019,49,2019-05-01,Chennai,M A Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,Chennai Super Kings,80,runs,Imran Tahir,League
+2019,50,2019-05-02,Visakhapatnam,ACA-VDCA Stadium,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Sunrisers Hyderabad,4,wickets,David Warner,League
+2019,51,2019-05-03,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kings XI Punjab,Rajasthan Royals,bat,Rajasthan Royals,4,wickets,Jaydev Unadkat,League
+2019,52,2019-05-04,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kolkata Knight Riders,6,wickets,Andre Russell,League
+2019,53,2019-05-05,Delhi,Feroz Shah Kotla,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,Delhi Capitals,6,wickets,Prithvi Shaw,League
+2019,54,2019-05-05,Bangalore,M Chinnaswamy Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Royal Challengers Bangalore,4,wickets,Navdeep Saini,League
+2019,55,2019-05-06,Mohali,Punjab Cricket Association IS Bindra Stadium,Kings XI Punjab,Chennai Super Kings,Chennai Super Kings,field,Kings XI Punjab,6,wickets,KL Rahul,League
+2019,56,2019-05-07,Mumbai,Wankhede Stadium,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,9,wickets,Rohit Sharma,League
+2019,57,2019-05-07,Chennai,M A Chidambaram Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Mumbai Indians,6,runs,Jasprit Bumrah,Qualifier 1
+2019,58,2019-05-08,Visakhapatnam,ACA-VDCA Stadium,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,Delhi Capitals,2,wickets,Rishabh Pant,Eliminator
+2019,59,2019-05-10,Visakhapatnam,ACA-VDCA Stadium,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,Chennai Super Kings,6,wickets,Shane Watson,Qualifier 2
+2019,60,2019-05-12,Hyderabad,Rajiv Gandhi International Cricket Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,Mumbai Indians,1,runs,Jasprit Bumrah,Final
+2020,1,2020-09-19,Abu Dhabi,Sheikh Zayed Cricket Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,5,wickets,Ambati Rayudu,League
+2020,2,2020-09-20,Dubai,Dubai International Cricket Stadium,Delhi Capitals,Kings XI Punjab,Kings XI Punjab,field,Delhi Capitals,Super Over,Super Over,Marcus Stoinis,League
+2020,3,2020-09-21,Dubai,Dubai International Cricket Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Royal Challengers Bangalore,10,runs,Yuzvendra Chahal,League
+2020,4,2020-09-22,Sharjah,Sharjah Cricket Stadium,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,Rajasthan Royals,16,runs,Sanju Samson,League
+2020,5,2020-09-23,Abu Dhabi,Sheikh Zayed Cricket Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Mumbai Indians,49,runs,Rohit Sharma,League
+2020,6,2020-09-24,Dubai,Dubai International Cricket Stadium,Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kings XI Punjab,97,runs,KL Rahul,League
+2020,7,2020-09-25,Dubai,Dubai International Cricket Stadium,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,Delhi Capitals,44,runs,Prithvi Shaw,League
+2020,8,2020-09-26,Abu Dhabi,Sheikh Zayed Cricket Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Kolkata Knight Riders,7,wickets,Shubman Gill,League
+2020,9,2020-09-27,Sharjah,Sharjah Cricket Stadium,Kings XI Punjab,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,4,wickets,Sanju Samson,League
+2020,10,2020-09-28,Dubai,Dubai International Cricket Stadium,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Royal Challengers Bangalore,Super Over,Super Over,AB de Villiers,League
+2020,11,2020-09-29,Abu Dhabi,Sheikh Zayed Cricket Stadium,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,Sunrisers Hyderabad,15,runs,Rashid Khan,League
+2020,12,2020-09-30,Dubai,Dubai International Cricket Stadium,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,Kolkata Knight Riders,37,runs,Shivam Mavi,League
+2020,13,2020-10-01,Abu Dhabi,Sheikh Zayed Cricket Stadium,Mumbai Indians,Kings XI Punjab,Kings XI Punjab,field,Mumbai Indians,48,runs,Kieron Pollard,League
+2020,14,2020-10-02,Dubai,Dubai International Cricket Stadium,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,7,runs,Priyam Garg,League
+2020,15,2020-10-03,Abu Dhabi,Sheikh Zayed Cricket Stadium,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,Royal Challengers Bangalore,8,wickets,Yuzvendra Chahal,League
+2020,16,2020-10-03,Sharjah,Sharjah Cricket Stadium,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Delhi Capitals,18,runs,Shreyas Iyer,League
+2020,17,2020-10-04,Sharjah,Sharjah Cricket Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,Mumbai Indians,34,runs,Trent Boult,League
+2020,18,2020-10-04,Dubai,Dubai International Cricket Stadium,Kings XI Punjab,Chennai Super Kings,Kings XI Punjab,bat,Chennai Super Kings,10,wickets,Shane Watson,League
+2020,19,2020-10-05,Dubai,Dubai International Cricket Stadium,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Delhi Capitals,59,runs,Axar Patel,League
+2020,20,2020-10-06,Abu Dhabi,Sheikh Zayed Cricket Stadium,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,Mumbai Indians,57,runs,Suryakumar Yadav,League
+2020,21,2020-10-07,Abu Dhabi,Sheikh Zayed Cricket Stadium,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,Kolkata Knight Riders,10,runs,Rahul Tripathi,League
+2020,22,2020-10-08,Dubai,Dubai International Cricket Stadium,Sunrisers Hyderabad,Kings XI Punjab,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,69,runs,Jonny Bairstow,League
+2020,23,2020-10-09,Sharjah,Sharjah Cricket Stadium,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,Delhi Capitals,46,runs,Ravichandran Ashwin,League
+2020,24,2020-10-10,Abu Dhabi,Sheikh Zayed Cricket Stadium,Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders,bat,Kolkata Knight Riders,2,runs,Dinesh Karthik,League
+2020,25,2020-10-10,Dubai,Dubai International Cricket Stadium,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,37,runs,Virat Kohli,League
+2020,26,2020-10-11,Dubai,Dubai International Cricket Stadium,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,Rajasthan Royals,5,wickets,Rahul Tewatia,League
+2020,27,2020-10-11,Abu Dhabi,Sheikh Zayed Cricket Stadium,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,Mumbai Indians,5,wickets,Quinton de Kock,League
+2020,28,2020-10-12,Sharjah,Sharjah Cricket Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,82,runs,AB de Villiers,League
+2020,29,2020-10-13,Dubai,Dubai International Cricket Stadium,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Chennai Super Kings,20,runs,Ravindra Jadeja,League
+2020,30,2020-10-14,Dubai,Dubai International Cricket Stadium,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,Delhi Capitals,13,runs,Anrich Nortje,League
+2020,31,2020-10-15,Sharjah,Sharjah Cricket Stadium,Royal Challengers Bangalore,Kings XI Punjab,Royal Challengers Bangalore,bat,Kings XI Punjab,8,wickets,KL Rahul,League
+2020,32,2020-10-16,Abu Dhabi,Sheikh Zayed Cricket Stadium,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,Mumbai Indians,8,wickets,Quinton de Kock,League
+2020,33,2020-10-17,Dubai,Dubai International Cricket Stadium,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,Royal Challengers Bangalore,7,wickets,AB de Villiers,League
+2020,34,2020-10-17,Sharjah,Sharjah Cricket Stadium,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,Delhi Capitals,5,wickets,Shikhar Dhawan,League
+2020,35,2020-10-18,Abu Dhabi,Sheikh Zayed Cricket Stadium,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kolkata Knight Riders,Super Over,Super Over,Lockie Ferguson,League
+2020,36,2020-10-18,Dubai,Dubai International Cricket Stadium,Mumbai Indians,Kings XI Punjab,Mumbai Indians,bat,Kings XI Punjab,Super Over,Super Over,KL Rahul,League
+2020,37,2020-10-19,Abu Dhabi,Sheikh Zayed Cricket Stadium,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,Rajasthan Royals,7,wickets,Jos Buttler,League
+2020,38,2020-10-20,Dubai,Dubai International Cricket Stadium,Delhi Capitals,Kings XI Punjab,Delhi Capitals,bat,Kings XI Punjab,5,wickets,Shikhar Dhawan,League
+2020,39,2020-10-21,Abu Dhabi,Sheikh Zayed Cricket Stadium,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,Royal Challengers Bangalore,8,wickets,Mohammed Siraj,League
+2020,40,2020-10-22,Dubai,Dubai International Cricket Stadium,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,8,wickets,Manish Pandey,League
+2020,41,2020-10-23,Sharjah,Sharjah Cricket Stadium,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,10,wickets,Trent Boult,League
+2020,42,2020-10-24,Abu Dhabi,Sheikh Zayed Cricket Stadium,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,Kolkata Knight Riders,59,runs,Varun Chakravarthy,League
+2020,43,2020-10-24,Dubai,Dubai International Cricket Stadium,Kings XI Punjab,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kings XI Punjab,12,runs,Chris Jordan,League
+2020,44,2020-10-25,Dubai,Dubai International Cricket Stadium,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,Chennai Super Kings,8,wickets,Ruturaj Gaikwad,League
+2020,45,2020-10-25,Abu Dhabi,Sheikh Zayed Cricket Stadium,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,Rajasthan Royals,8,wickets,Ben Stokes,League
+2020,46,2020-10-26,Abu Dhabi,Sheikh Zayed Cricket Stadium,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Kolkata Knight Riders,10,wickets,Nitish Rana,League
+2020,47,2020-10-27,Sharjah,Sharjah Cricket Stadium,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,57,runs,Jasprit Bumrah,League
+2020,48,2020-10-28,Abu Dhabi,Sheikh Zayed Cricket Stadium,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Delhi Capitals,17,runs,Kagiso Rabada,League
+2020,49,2020-10-29,Abu Dhabi,Sheikh Zayed Cricket Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,5,wickets,Jason Holder,League
+2020,50,2020-10-30,Abu Dhabi,Sheikh Zayed Cricket Stadium,Kings XI Punjab,Rajasthan Royals,Rajasthan Royals,field,Kings XI Punjab,6,wickets,Nicholas Pooran,League
+2020,51,2020-10-31,Dubai,Dubai International Cricket Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,Mumbai Indians,34,runs,Trent Boult,League
+2020,52,2020-10-31,Sharjah,Sharjah Cricket Stadium,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,Kolkata Knight Riders,60,runs,Pat Cummins,League
+2020,53,2020-11-01,Dubai,Dubai International Cricket Stadium,Kings XI Punjab,Chennai Super Kings,Chennai Super Kings,field,Kings XI Punjab,9,wickets,KL Rahul,League
+2020,54,2020-11-01,Abu Dhabi,Sheikh Zayed Cricket Stadium,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,field,Delhi Capitals,6,wickets,Shimron Hetmyer,League
+2020,55,2020-11-02,Abu Dhabi,Sheikh Zayed Cricket Stadium,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,Mumbai Indians,10,wickets,Quinton de Kock,League
+2020,56,2020-11-03,Sharjah,Sharjah Cricket Stadium,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,Kolkata Knight Riders,191,runs,Varun Chakravarthy,League
+2020,57,2020-11-05,Dubai,Dubai International Cricket Stadium,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Mumbai Indians,57,runs,Jasprit Bumrah,Qualifier 1
+2020,58,2020-11-06,Abu Dhabi,Sheikh Zayed Cricket Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,6,wickets,Kane Williamson,Eliminator
+2020,59,2020-11-08,Abu Dhabi,Sheikh Zayed Cricket Stadium,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,Delhi Capitals,17,runs,Marcus Stoinis,Qualifier 2
+2020,60,2020-11-10,Dubai,Dubai International Cricket Stadium,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,Mumbai Indians,5,wickets,Trent Boult,Final
+2021,1,2021-04-09,Chennai,M. A. Chidambaram Stadium,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,2,wickets,Harshal Patel,League
+2021,2,2021-04-10,Mumbai,Wankhede Stadium,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,7,wickets,Shikhar Dhawan,League
+2021,3,2021-04-11,Chennai,M. A. Chidambaram Stadium,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kolkata Knight Riders,10,runs,Nitish Rana,League
+2021,4,2021-04-12,Mumbai,Wankhede Stadium,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,Punjab Kings,4,runs,Sanju Samson,League
+2021,5,2021-04-13,Chennai,M. A. Chidambaram Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Mumbai Indians,10,runs,Rahul Chahar,League
+2021,6,2021-04-14,Chennai,M. A. Chidambaram Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Royal Challengers Bangalore,6,runs,Glenn Maxwell,League
+2021,7,2021-04-15,Mumbai,Wankhede Stadium,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,3,wickets,Jaydev Unadkat,League
+2021,8,2021-04-16,Mumbai,Wankhede Stadium,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,6,wickets,Deepak Chahar,League
+2021,9,2021-04-17,Chennai,M. A. Chidambaram Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,Mumbai Indians,13,runs,Kieron Pollard,League
+2021,10,2021-04-18,Chennai,M. A. Chidambaram Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,38,runs,AB de Villiers,League
+2021,11,2021-04-18,Mumbai,Wankhede Stadium,Punjab Kings,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,6,wickets,Shikhar Dhawan,League
+2021,12,2021-04-19,Mumbai,Wankhede Stadium,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Chennai Super Kings,45,runs,Moeen Ali,League
+2021,13,2021-04-20,Chennai,M. A. Chidambaram Stadium,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,Delhi Capitals,6,wickets,Amit Mishra,League
+2021,14,2021-04-21,Chennai,M. A. Chidambaram Stadium,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,Sunrisers Hyderabad,9,wickets,Jonny Bairstow,League
+2021,15,2021-04-21,Mumbai,Wankhede Stadium,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Chennai Super Kings,18,runs,Faf du Plessis,League
+2021,16,2021-04-22,Mumbai,Wankhede Stadium,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,10,wickets,Devdutt Padikkal,League
+2021,17,2021-04-23,Chennai,M. A. Chidambaram Stadium,Mumbai Indians,Punjab Kings,Punjab Kings,field,Punjab Kings,9,wickets,KL Rahul,League
+2021,18,2021-04-24,Mumbai,Wankhede Stadium,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,6,wickets,Chris Morris,League
+2021,19,2021-04-25,Mumbai,Wankhede Stadium,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,Chennai Super Kings,69,runs,Ravindra Jadeja,League
+2021,20,2021-04-25,Chennai,M. A. Chidambaram Stadium,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,Delhi Capitals,Super Over,Super Over,Prithvi Shaw,League
+2021,21,2021-04-26,Ahmedabad,Narendra Modi Stadium,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,5,wickets,Eoin Morgan,League
+2021,22,2021-04-27,Ahmedabad,Narendra Modi Stadium,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,Royal Challengers Bangalore,1,run,AB de Villiers,League
+2021,23,2021-04-28,Delhi,Arun Jaitley Stadium,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,Chennai Super Kings,7,wickets,Ruturaj Gaikwad,League
+2021,24,2021-04-29,Delhi,Arun Jaitley Stadium,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,7,wickets,Quinton de Kock,League
+2021,25,2021-04-29,Ahmedabad,Narendra Modi Stadium,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,7,wickets,Prithvi Shaw,League
+2021,26,2021-04-30,Ahmedabad,Narendra Modi Stadium,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Punjab Kings,34,runs,Harpreet Brar,League
+2021,27,2021-05-01,Delhi,Arun Jaitley Stadium,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,4,wickets,Kieron Pollard,League
+2021,28,2021-05-02,Delhi,Arun Jaitley Stadium,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Rajasthan Royals,55,runs,Jos Buttler,League
+2021,29,2021-05-02,Ahmedabad,Narendra Modi Stadium,Punjab Kings,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,7,wickets,Mayank Agarwal,League
+2021,30,2021-09-19,Dubai,Dubai International Cricket Stadium,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,Chennai Super Kings,20,runs,Ruturaj Gaikwad,League
+2021,31,2021-09-20,Abu Dhabi,Sheikh Zayed Cricket Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,Kolkata Knight Riders,9,wickets,Varun Chakravarthy,League
+2021,32,2021-09-21,Dubai,Dubai International Cricket Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Rajasthan Royals,2,runs,Kartik Tyagi,League
+2021,33,2021-09-22,Dubai,Dubai International Cricket Stadium,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,Delhi Capitals,8,wickets,Anrich Nortje,League
+2021,34,2021-09-23,Abu Dhabi,Sheikh Zayed Cricket Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,7,wickets,Sunil Narine,League
+2021,35,2021-09-24,Sharjah,Sharjah Cricket Stadium,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,6,wickets,Dwayne Bravo,League
+2021,36,2021-09-25,Abu Dhabi,Sheikh Zayed Cricket Stadium,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,Delhi Capitals,33,runs,Shreyas Iyer,League
+2021,37,2021-09-25,Sharjah,Sharjah Cricket Stadium,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Punjab Kings,5,runs,Jason Holder,League
+2021,38,2021-09-26,Abu Dhabi,Sheikh Zayed Cricket Stadium,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,Chennai Super Kings,2,wickets,Ravindra Jadeja,League
+2021,39,2021-09-26,Dubai,Dubai International Cricket Stadium,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Royal Challengers Bangalore,54,runs,Glenn Maxwell,League
+2021,40,2021-09-27,Dubai,Dubai International Cricket Stadium,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,Sunrisers Hyderabad,7,wickets,Jason Roy,League
+2021,41,2021-09-28,Sharjah,Sharjah Cricket Stadium,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,3,wickets,Sunil Narine,League
+2021,42,2021-09-28,Abu Dhabi,Sheikh Zayed Cricket Stadium,Punjab Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,6,wickets,Kieron Pollard,League
+2021,43,2021-09-29,Dubai,Dubai International Cricket Stadium,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,7,wickets,Yuzvendra Chahal,League
+2021,44,2021-09-30,Sharjah,Sharjah Cricket Stadium,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,Chennai Super Kings,6,wickets,Josh Hazlewood,League
+2021,45,2021-10-01,Dubai,Dubai International Cricket Stadium,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,9,wickets,Sunil Narine,League
+2021,46,2021-10-02,Abu Dhabi,Sheikh Zayed Cricket Stadium,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,4,wickets,Rishabh Pant,League
+2021,47,2021-10-02,Sharjah,Sharjah Cricket Stadium,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,Rajasthan Royals,7,wickets,Devdutt Padikkal,League
+2021,48,2021-10-03,Dubai,Dubai International Cricket Stadium,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,6,runs,Harshal Patel,League
+2021,49,2021-10-03,Sharjah,Sharjah Cricket Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,10,runs,Rashid Khan,League
+2021,50,2021-10-04,Abu Dhabi,Sheikh Zayed Cricket Stadium,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,Chennai Super Kings,3,wickets,Ravindra Jadeja,League
+2021,51,2021-10-04,Dubai,Dubai International Cricket Stadium,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,8,wickets,Hardik Pandya,League
+2021,52,2021-10-05,Sharjah,Sharjah Cricket Stadium,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,4,runs,Yuzvendra Chahal,League
+2021,53,2021-10-06,Abu Dhabi,Sheikh Zayed Cricket Stadium,Punjab Kings,Chennai Super Kings,Punjab Kings,bat,Chennai Super Kings,6,wickets,Sam Curran,League
+2021,54,2021-10-06,Dubai,Dubai International Cricket Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,86,runs,Nitish Rana,League
+2021,55,2021-10-07,Sharjah,Sharjah Cricket Stadium,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,42,runs,Rohit Sharma,League
+2021,56,2021-10-08,Abu Dhabi,Sheikh Zayed Cricket Stadium,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,Royal Challengers Bangalore,7,wickets,Yuzvendra Chahal,League
+2021,57,2021-10-10,Dubai,Dubai International Cricket Stadium,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,Chennai Super Kings,1,run,Ravindra Jadeja,Qualifier 1
+2021,58,2021-10-11,Abu Dhabi,Sheikh Zayed Cricket Stadium,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Kolkata Knight Riders,38,runs,Varun Chakravarthy,Eliminator
+2021,59,2021-10-13,Abu Dhabi,Sheikh Zayed Cricket Stadium,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,3,wickets,Sunil Narine,Qualifier 2
+2021,60,2021-10-15,Dubai,Dubai International Cricket Stadium,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,27,runs,Ravindra Jadeja,Final
+2022,1,2022-03-26,Mumbai,Wankhede Stadium,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,6,wickets,Umesh Yadav,League
+2022,2,2022-03-27,Mumbai,Brabourne Stadium,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,4,wickets,Kuldeep Yadav,League
+2022,3,2022-03-27,Navi Mumbai,DY Patil Stadium,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,Punjab Kings,5,wickets,Odean Smith,League
+2022,4,2022-03-28,Mumbai,Wankhede Stadium,Lucknow Super Giants,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,5,wickets,Mohammed Shami,League
+2022,5,2022-03-29,Pune,MCA International Stadium,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Rajasthan Royals,61,runs,Sanju Samson,League
+2022,6,2022-03-30,Navi Mumbai,DY Patil Stadium,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,3,wickets,Wanindu Hasaranga,League
+2022,7,2022-03-31,Mumbai,Brabourne Stadium,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,6,wickets,Evin Lewis,League
+2022,8,2022-04-01,Mumbai,Wankhede Stadium,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,6,wickets,Umesh Yadav,League
+2022,9,2022-04-02,Navi Mumbai,DY Patil Stadium,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Rajasthan Royals,23,runs,Jos Buttler,League
+2022,10,2022-04-02,Pune,MCA International Stadium,Gujarat Titans,Delhi Capitals,Delhi Capitals,field,Gujarat Titans,14,runs,Lockie Ferguson,League
+2022,11,2022-04-03,Mumbai,Brabourne Stadium,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,Punjab Kings,54,runs,Liam Livingstone,League
+2022,12,2022-04-04,Navi Mumbai,DY Patil Stadium,Lucknow Super Giants,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Lucknow Super Giants,12,runs,Avesh Khan,League
+2022,13,2022-04-05,Mumbai,Wankhede Stadium,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,4,wickets,Dinesh Karthik,League
+2022,14,2022-04-06,Pune,MCA International Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,5,wickets,Pat Cummins,League
+2022,15,2022-04-07,Navi Mumbai,DY Patil Stadium,Delhi Capitals,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,6,wickets,Quinton de Kock,League
+2022,16,2022-04-08,Mumbai,Brabourne Stadium,Punjab Kings,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,6,wickets,Shubman Gill,League
+2022,17,2022-04-09,Navi Mumbai,DY Patil Stadium,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,8,wickets,Abhishek Sharma,League
+2022,18,2022-04-09,Pune,MCA International Stadium,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,7,wickets,Anuj Rawat,League
+2022,19,2022-04-10,Mumbai,Brabourne Stadium,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Delhi Capitals,44,runs,Kuldeep Yadav,League
+2022,20,2022-04-10,Mumbai,Wankhede Stadium,Rajasthan Royals,Lucknow Super Giants,Lucknow Super Giants,field,Rajasthan Royals,3,runs,Yuzvendra Chahal,League
+2022,21,2022-04-11,Navi Mumbai,DY Patil Stadium,Gujarat Titans,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,8,wickets,Kane Williamson,League
+2022,22,2022-04-12,Navi Mumbai,DY Patil Stadium,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Chennai Super Kings,23,runs,Shivam Dube,League
+2022,23,2022-04-13,Pune,MCA International Stadium,Punjab Kings,Mumbai Indians,Mumbai Indians,field,Punjab Kings,12,runs,Mayank Agarwal,League
+2022,24,2022-04-14,Navi Mumbai,DY Patil Stadium,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,field,Gujarat Titans,37,runs,Hardik Pandya,League
+2022,25,2022-04-15,Mumbai,Brabourne Stadium,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,7,wickets,Rahul Tripathi,League
+2022,26,2022-04-16,Mumbai,Brabourne Stadium,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,field,Lucknow Super Giants,18,runs,KL Rahul,League
+2022,27,2022-04-16,Mumbai,Wankhede Stadium,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,Royal Challengers Bangalore,16,runs,Dinesh Karthik,League
+2022,28,2022-04-17,Navi Mumbai,DY Patil Stadium,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,7,wickets,Umran Malik,League
+2022,29,2022-04-17,Pune,MCA International Stadium,Chennai Super Kings,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,3,wickets,David Miller,League
+2022,30,2022-04-18,Mumbai,Brabourne Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Rajasthan Royals,7,runs,Yuzvendra Chahal,League
+2022,31,2022-04-19,Navi Mumbai,DY Patil Stadium,Royal Challengers Bangalore,Lucknow Super Giants,Lucknow Super Giants,field,Royal Challengers Bangalore,18,runs,Faf du Plessis,League
+2022,32,2022-04-20,Mumbai,Brabourne Stadium,Punjab Kings,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,9,wickets,Kuldeep Yadav,League
+2022,33,2022-04-21,Navi Mumbai,DY Patil Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,3,wickets,Mukesh Choudhary,League
+2022,34,2022-04-22,Mumbai,Wankhede Stadium,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,Rajasthan Royals,15,runs,Jos Buttler,League
+2022,35,2022-04-23,Navi Mumbai,DY Patil Stadium,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans,bat,Gujarat Titans,8,runs,Rashid Khan,League
+2022,36,2022-04-23,Mumbai,Brabourne Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,9,wickets,Marco Jansen,League
+2022,37,2022-04-24,Mumbai,Wankhede Stadium,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,field,Lucknow Super Giants,36,runs,KL Rahul,League
+2022,38,2022-04-25,Mumbai,Wankhede Stadium,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,Punjab Kings,11,runs,Shikhar Dhawan,League
+2022,39,2022-04-26,Pune,MCA International Stadium,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Rajasthan Royals,29,runs,Riyan Parag,League
+2022,40,2022-04-27,Mumbai,Wankhede Stadium,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,5,wickets,Umran Malik,League
+2022,41,2022-04-28,Mumbai,Wankhede Stadium,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,4,wickets,Kuldeep Yadav,League
+2022,42,2022-04-29,Pune,MCA International Stadium,Lucknow Super Giants,Punjab Kings,Punjab Kings,field,Lucknow Super Giants,20,runs,Krunal Pandya,League
+2022,43,2022-04-30,Mumbai,Brabourne Stadium,Royal Challengers Bangalore,Gujarat Titans,Royal Challengers Bangalore,bat,Gujarat Titans,6,wickets,Rahul Tewatia,League
+2022,44,2022-04-30,Navi Mumbai,DY Patil Stadium,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,5,wickets,Suryakumar Yadav,League
+2022,45,2022-05-01,Mumbai,Wankhede Stadium,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants,bat,Lucknow Super Giants,6,runs,Mohsin Khan,League
+2022,46,2022-05-01,Pune,MCA International Stadium,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Chennai Super Kings,13,runs,Ruturaj Gaikwad,League
+2022,47,2022-05-02,Mumbai,Wankhede Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,7,wickets,Rinku Singh,League
+2022,48,2022-05-03,Navi Mumbai,DY Patil Stadium,Gujarat Titans,Punjab Kings,Gujarat Titans,bat,Punjab Kings,8,wickets,Kagiso Rabada,League
+2022,49,2022-05-04,Pune,MCA International Stadium,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Royal Challengers Bangalore,13,runs,Harshal Patel,League
+2022,50,2022-05-05,Mumbai,Brabourne Stadium,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Delhi Capitals,21,runs,David Warner,League
+2022,51,2022-05-06,Mumbai,Wankhede Stadium,Mumbai Indians,Gujarat Titans,Mumbai Indians,field,Gujarat Titans,5,runs,Lockie Ferguson,League
+2022,52,2022-05-07,Pune,MCA International Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Rajasthan Royals,6,wickets,Yuzvendra Chahal,League
+2022,53,2022-05-08,Navi Mumbai,DY Patil Stadium,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,2,runs,Marcus Stoinis,League
+2022,54,2022-05-09,Pune,MCA International Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Royal Challengers Bangalore,67,runs,Dinesh Karthik,League
+2022,55,2022-05-10,Mumbai,Wankhede Stadium,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,Chennai Super Kings,91,runs,Ambati Rayudu,League
+2022,56,2022-05-11,Pune,MCA International Stadium,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Kolkata Knight Riders,52,runs,Tim Southee,League
+2022,57,2022-05-12,Pune,MCA International Stadium,Gujarat Titans,Lucknow Super Giants,Lucknow Super Giants,field,Gujarat Titans,62,runs,Hardik Pandya,League
+2022,58,2022-05-13,Mumbai,Brabourne Stadium,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,Rajasthan Royals,8,wickets,Yuzvendra Chahal,League
+2022,59,2022-05-14,Mumbai,Wankhede Stadium,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Chennai Super Kings,13,runs,Maheesh Theekshana,League
+2022,60,2022-05-15,Pune,MCA International Stadium,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,bat,Punjab Kings,54,runs,Aiden Markram,League
+2022,61,2022-05-16,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kolkata Knight Riders,54,runs,Pat Cummins,League
+2022,62,2022-05-17,Mumbai,Wankhede Stadium,Chennai Super Kings,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,7,wickets,Shubman Gill,League
+2022,63,2022-05-18,Mumbai,Brabourne Stadium,Rajasthan Royals,Lucknow Super Giants,Rajasthan Royals,bat,Rajasthan Royals,24,runs,Jos Buttler,League
+2022,64,2022-05-19,Mumbai,Wankhede Stadium,Delhi Capitals,Punjab Kings,Delhi Capitals,field,Delhi Capitals,17,runs,David Warner,League
+2022,65,2022-05-20,Pune,MCA International Stadium,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,3,runs,Umran Malik,League
+2022,66,2022-05-21,Kolkata,Eden Gardens,Lucknow Super Giants,Kolkata Knight Riders,Lucknow Super Giants,bat,Kolkata Knight Riders,2,runs,Rinku Singh,League
+2022,67,2022-05-22,Ahmedabad,Narendra Modi Stadium,Royal Challengers Bangalore,Gujarat Titans,Gujarat Titans,field,Royal Challengers Bangalore,8,wickets,Dinesh Karthik,League
+2022,68,2022-05-23,Mumbai,Wankhede Stadium,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,Rajasthan Royals,5,wickets,Jos Buttler,League
+2022,69,2022-05-24,Mumbai,Brabourne Stadium,Delhi Capitals,Mumbai Indians,Delhi Capitals,field,Delhi Capitals,5,wickets,Rishabh Pant,League
+2022,70,2022-05-25,Pune,MCA International Stadium,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,Sunrisers Hyderabad,5,wickets,Nicholas Pooran,League
+2022,71,2022-05-24,Kolkata,Eden Gardens,Gujarat Titans,Rajasthan Royals,Gujarat Titans,field,Gujarat Titans,7,wickets,David Miller,Qualifier 1
+2022,72,2022-05-25,Kolkata,Eden Gardens,Lucknow Super Giants,Royal Challengers Bangalore,Lucknow Super Giants,field,Royal Challengers Bangalore,14,runs,Rajat Patidar,Eliminator
+2022,73,2022-05-27,Ahmedabad,Narendra Modi Stadium,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,Rajasthan Royals,7,wickets,Jos Buttler,Qualifier 2
+2022,74,2022-05-29,Ahmedabad,Narendra Modi Stadium,Rajasthan Royals,Gujarat Titans,Rajasthan Royals,bat,Gujarat Titans,7,wickets,Hardik Pandya,Final
+2023,1,2023-03-31,Ahmedabad,Narendra Modi Stadium,Chennai Super Kings,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,5,wickets,Rashid Khan,League
+2023,2,2023-04-01,Mohali,IS Bindra Stadium,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Punjab Kings,7,runs,Arshdeep Singh,League
+2023,3,2023-04-01,Lucknow,BRSABV Ekana Cricket Stadium,Lucknow Super Giants,Delhi Capitals,Delhi Capitals,field,Lucknow Super Giants,50,runs,Mark Wood,League
+2023,4,2023-04-02,Hyderabad,Rajiv Gandhi International Cricket Stadium,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Rajasthan Royals,72,runs,Jos Buttler,League
+2023,5,2023-04-02,Bengaluru,M. Chinnaswamy Stadium,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,8,wickets,Faf du Plessis,League
+2023,6,2023-04-03,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,field,Chennai Super Kings,12,runs,Moeen Ali,League
+2023,7,2023-04-04,Delhi,Arun Jaitley Stadium,Delhi Capitals,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,6,wickets,Sai Sudharsan,League
+2023,8,2023-04-05,Guwahati,ACA Stadium,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,Punjab Kings,5,runs,Nathan Ellis,League
+2023,9,2023-04-06,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kolkata Knight Riders,81,runs,Shardul Thakur,League
+2023,10,2023-04-07,Lucknow,BRSABV Ekana Cricket Stadium,Sunrisers Hyderabad,Lucknow Super Giants,Sunrisers Hyderabad,bat,Lucknow Super Giants,5,wickets,Krunal Pandya,League
+2023,11,2023-04-08,Guwahati,ACA Stadium,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,Rajasthan Royals,57,runs,Yashasvi Jaiswal,League
+2023,12,2023-04-08,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,7,wickets,Ravindra Jadeja,League
+2023,13,2023-04-09,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans,bat,Kolkata Knight Riders,3,wickets,Rinku Singh,League
+2023,14,2023-04-09,Hyderabad,Rajiv Gandhi International Cricket Stadium,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,8,wickets,Shikhar Dhawan,League
+2023,15,2023-04-10,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bangalore,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,1,wicket,Nicholas Pooran,League
+2023,16,2023-04-11,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,6,wickets,Rohit Sharma,League
+2023,17,2023-04-12,Chennai,M. A. Chidambaram Stadium,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,Rajasthan Royals,3,runs,Ravichandran Ashwin,League
+2023,18,2023-04-13,Mohali,IS Bindra Stadium,Punjab Kings,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,6,wickets,Shubman Gill,League
+2023,19,2023-04-14,Kolkata,Eden Gardens,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,Sunrisers Hyderabad,23,runs,Harry Brook,League
+2023,20,2023-04-15,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,Royal Challengers Bangalore,23,runs,Virat Kohli,League
+2023,21,2023-04-15,Lucknow,BRSABV Ekana Cricket Stadium,Lucknow Super Giants,Punjab Kings,Punjab Kings,field,Punjab Kings,2,wickets,Sikandar Raza,League
+2023,22,2023-04-16,Mumbai,Wankhede Stadium,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,5,wickets,Venkatesh Iyer,League
+2023,23,2023-04-16,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,3,wickets,Shimron Hetmyer,League
+2023,24,2023-04-17,Bengaluru,M. Chinnaswamy Stadium,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Chennai Super Kings,8,runs,Devon Conway,League
+2023,25,2023-04-18,Hyderabad,Rajiv Gandhi International Cricket Stadium,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Mumbai Indians,14,runs,Cameron Green,League
+2023,26,2023-04-19,Jaipur,Sawai Mansingh Stadium,Lucknow Super Giants,Rajasthan Royals,Rajasthan Royals,field,Lucknow Super Giants,10,runs,Marcus Stoinis,League
+2023,27,2023-04-20,Mohali,IS Bindra Stadium,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,Royal Challengers Bangalore,24,runs,Faf du Plessis,League
+2023,28,2023-04-20,Delhi,Arun Jaitley Stadium,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,4,wickets,Ishant Sharma,League
+2023,29,2023-04-21,Chennai,M. A. Chidambaram Stadium,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,7,wickets,Ravindra Jadeja,League
+2023,30,2023-04-22,Lucknow,BRSABV Ekana Cricket Stadium,Gujarat Titans,Lucknow Super Giants,Gujarat Titans,bat,Gujarat Titans,7,runs,Mohit Sharma,League
+2023,31,2023-04-22,Mumbai,Wankhede Stadium,Punjab Kings,Mumbai Indians,Mumbai Indians,field,Punjab Kings,13,runs,Sam Curran,League
+2023,32,2023-04-23,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Royal Challengers Bangalore,7,runs,Glenn Maxwell,League
+2023,33,2023-04-23,Kolkata,Eden Gardens,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Chennai Super Kings,49,runs,Ajinkya Rahane,League
+2023,34,2023-04-24,Hyderabad,Rajiv Gandhi International Cricket Stadium,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,Delhi Capitals,7,runs,Axar Patel,League
+2023,35,2023-04-25,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Mumbai Indians,Mumbai Indians,field,Gujarat Titans,55,runs,Abhinav Manohar,League
+2023,36,2023-04-26,Bengaluru,M. Chinnaswamy Stadium,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kolkata Knight Riders,21,runs,Varun Chakravarthy,League
+2023,37,2023-04-27,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,Rajasthan Royals,32,runs,Yashasvi Jaiswal,League
+2023,38,2023-04-28,Mohali,IS Bindra Stadium,Lucknow Super Giants,Punjab Kings,Punjab Kings,field,Lucknow Super Giants,56,runs,Marcus Stoinis,League
+2023,39,2023-04-29,Kolkata,Eden Gardens,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,7,wickets,Josh Little,League
+2023,40,2023-04-29,Delhi,Arun Jaitley Stadium,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,9,runs,Mitchell Marsh,League
+2023,41,2023-04-30,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,Punjab Kings,4,wickets,Devon Conway,League
+2023,42,2023-04-30,Mumbai,Wankhede Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,Mumbai Indians,6,wickets,Yashasvi Jaiswal,League
+2023,43,2023-05-01,Lucknow,BRSABV Ekana Cricket Stadium,Royal Challengers Bangalore,Lucknow Super Giants,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,18,runs,Faf du Plessis,League
+2023,44,2023-05-02,Ahmedabad,Narendra Modi Stadium,Delhi Capitals,Gujarat Titans,Delhi Capitals,bat,Delhi Capitals,5,runs,Mohammed Shami,League
+2023,45,2023-05-03,Lucknow,BRSABV Ekana Cricket Stadium,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings,field,No Result,,,,League
+2023,46,2023-05-03,Mohali,IS Bindra Stadium,Punjab Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,6,wickets,Ishan Kishan,League
+2023,47,2023-05-04,Hyderabad,Rajiv Gandhi International Cricket Stadium,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,Kolkata Knight Riders,5,runs,Abhishek Sharma,League
+2023,48,2023-05-05,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,Sunrisers Hyderabad,20,runs,Mayank Agarwal,League
+2023,49,2023-05-05,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Chennai Super Kings,6,wickets,Ajinkya Rahane,League
+2023,50,2023-05-06,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,Royal Challengers Bangalore,5,wickets,Faf du Plessis,League
+2023,51,2023-05-07,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,bat,Gujarat Titans,56,runs,Hardik Pandya,League
+2023,52,2023-05-08,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,Sunrisers Hyderabad,72,runs,Mayank Agarwal,League
+2023,53,2023-05-08,Kolkata,Eden Gardens,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,Kolkata Knight Riders,5,wickets,Sunil Narine,League
+2023,54,2023-05-10,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Mumbai Indians,6,wickets,Ishan Kishan,League
+2023,55,2023-05-11,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,Chennai Super Kings,27,runs,Ravindra Jadeja,League
+2023,56,2023-05-12,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Rajasthan Royals,9,wickets,Trent Boult,League
+2023,57,2023-05-12,Mumbai,Wankhede Stadium,Mumbai Indians,Gujarat Titans,Mumbai Indians,bat,Mumbai Indians,27,runs,Ishan Kishan,League
+2023,58,2023-05-14,Guwahati,ACA Stadium,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Rajasthan Royals,7,wickets,Jos Buttler,League
+2023,59,2023-05-14,Mohali,IS Bindra Stadium,Punjab Kings,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,31,runs,Mitchell Marsh,League
+2023,60,2023-05-15,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,Royal Challengers Bangalore,112,runs,Glenn Maxwell,League
+2023,61,2023-05-16,Kolkata,Eden Gardens,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Chennai Super Kings,6,wickets,Ruturaj Gaikwad,League
+2023,62,2023-05-17,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Gujarat Titans,34,runs,Hardik Pandya,League
+2023,63,2023-05-18,Lucknow,BRSABV Ekana Cricket Stadium,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,field,Lucknow Super Giants,5,runs,KL Rahul,League
+2023,64,2023-05-19,Delhi,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Punjab Kings,field,Delhi Capitals,15,runs,David Warner,League
+2023,65,2023-05-20,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Royal Challengers Bangalore,8,wickets,Suyash Prabhudessai,League
+2023,66,2023-05-21,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Rajasthan Royals,4,wickets,Sanju Samson,League
+2023,67,2023-05-22,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,Chennai Super Kings,77,runs,Ruturaj Gaikwad,League
+2023,68,2023-05-23,Kolkata,Eden Gardens,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants,field,Kolkata Knight Riders,1,run,Venkatesh Iyer,League
+2023,69,2023-05-24,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Mumbai Indians,8,wickets,Ishan Kishan,League
+2023,70,2023-05-25,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Royal Challengers Bangalore,Gujarat Titans,field,Gujarat Titans,6,wickets,Mohammed Shami,League
+2023,71,2023-05-26,Chennai,M. A. Chidambaram Stadium,Gujarat Titans,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,5,wickets,Ruturaj Gaikwad,Qualifier 1
+2023,72,2023-05-28,Chennai,M. A. Chidambaram Stadium,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,18,runs,Ishan Kishan,Eliminator
+2023,73,2023-05-29,Ahmedabad,Narendra Modi Stadium,Mumbai Indians,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,7,wickets,Hardik Pandya,Qualifier 2
+2023,74,2023-05-30,Ahmedabad,Narendra Modi Stadium,Chennai Super Kings,Gujarat Titans,Gujarat Titans,field,Chennai Super Kings,5,wickets,Ruturaj Gaikwad,Final
+2024,1,2024-03-22,Chennai,M. A. Chidambaram Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,bat,Chennai Super Kings,6,wickets,Mustafizur Rahman,League
+2024,2,2024-03-23,Mullanpur,Maharaja Yadavindra Singh International Cricket Stadium,Delhi Capitals,Punjab Kings,Punjab Kings,field,Punjab Kings,4,wickets,Sam Curran,League
+2024,3,2024-03-23,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kolkata Knight Riders,4,runs,Andre Russell,League
+2024,4,2024-03-24,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Lucknow Super Giants,Rajasthan Royals,bat,Rajasthan Royals,20,runs,Sanju Samson,League
+2024,5,2024-03-24,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Mumbai Indians,Mumbai Indians,field,Gujarat Titans,6,runs,Sai Sudharsan,League
+2024,6,2024-03-25,Bengaluru,M. Chinnaswamy Stadium,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,4,wickets,Virat Kohli,League
+2024,7,2024-03-26,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Gujarat Titans,Gujarat Titans,field,Chennai Super Kings,63,runs,Shivam Dube,League
+2024,8,2024-03-27,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Sunrisers Hyderabad,31,runs,Abhishek Sharma,League
+2024,9,2024-03-28,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,Rajasthan Royals,12,runs,Riyan Parag,League
+2024,10,2024-03-29,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,7,wickets,Sunil Narine,League
+2024,11,2024-03-30,Lucknow,BRSABV Ekana Cricket Stadium,Lucknow Super Giants,Punjab Kings,Lucknow Super Giants,bat,Lucknow Super Giants,21,runs,Mayank Yadav,League
+2024,12,2024-03-31,Ahmedabad,Narendra Modi Stadium,Sunrisers Hyderabad,Gujarat Titans,Sunrisers Hyderabad,bat,Gujarat Titans,7,wickets,Mohit Sharma,League
+2024,13,2024-03-31,Visakhapatnam,ACA-VDCA Cricket Stadium,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,Delhi Capitals,20,runs,Khaleel Ahmed,League
+2024,14,2024-04-01,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,6,wickets,Trent Boult,League
+2024,15,2024-04-02,Bengaluru,M. Chinnaswamy Stadium,Lucknow Super Giants,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Lucknow Super Giants,28,runs,Mayank Yadav,League
+2024,16,2024-04-03,Visakhapatnam,ACA-VDCA Cricket Stadium,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,Kolkata Knight Riders,106,runs,Sunil Narine,League
+2024,17,2024-04-04,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Punjab Kings,Punjab Kings,field,Punjab Kings,3,wickets,Shashank Singh,League
+2024,18,2024-04-05,Hyderabad,Rajiv Gandhi International Cricket Stadium,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,6,wickets,Abhishek Sharma,League
+2024,19,2024-04-06,Jaipur,Sawai Mansingh Stadium,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,6,wickets,Jos Buttler,League
+2024,20,2024-04-07,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Mumbai Indians,29,runs,Romario Shepherd,League
+2024,21,2024-04-07,Lucknow,BRSABV Ekana Cricket Stadium,Lucknow Super Giants,Gujarat Titans,Lucknow Super Giants,bat,Lucknow Super Giants,33,runs,Yash Thakur,League
+2024,22,2024-04-08,Chennai,M. A. Chidambaram Stadium,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,7,wickets,Ravindra Jadeja,League
+2024,23,2024-04-09,Mullanpur,Maharaja Yadavindra Singh International Cricket Stadium,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,Sunrisers Hyderabad,2,runs,Nitish Kumar Reddy,League
+2024,24,2024-04-10,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,3,wickets,Rashid Khan,League
+2024,25,2024-04-11,Mumbai,Wankhede Stadium,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,7,wickets,Jasprit Bumrah,League
+2024,26,2024-04-12,Lucknow,BRSABV Ekana Cricket Stadium,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants,bat,Delhi Capitals,6,wickets,Kuldeep Yadav,League
+2024,27,2024-04-13,Mullanpur,Maharaja Yadavindra Singh International Cricket Stadium,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,3,wickets,Shimron Hetmyer,League
+2024,28,2024-04-14,Kolkata,Eden Gardens,Lucknow Super Giants,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,8,wickets,Phil Salt,League
+2024,29,2024-04-14,Mumbai,Wankhede Stadium,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Chennai Super Kings,20,runs,Matheesha Pathirana,League
+2024,30,2024-04-15,Bengaluru,M. Chinnaswamy Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Sunrisers Hyderabad,25,runs,Travis Head,League
+2024,31,2024-04-16,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,Rajasthan Royals,2,wickets,Jos Buttler,League
+2024,32,2024-04-17,Lucknow,BRSABV Ekana Cricket Stadium,Gujarat Titans,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,6,wickets,Kuldeep Yadav,League
+2024,33,2024-04-18,Mumbai,Wankhede Stadium,Punjab Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,9,runs,Romario Shepherd,League
+2024,34,2024-04-19,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,field,Chennai Super Kings,8,wickets,Mustafizur Rahman,League
+2024,35,2024-04-20,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,Sunrisers Hyderabad,67,runs,Abhishek Sharma,League
+2024,36,2024-04-21,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders,bat,Kolkata Knight Riders,1,run,Andre Russell,League
+2024,37,2024-04-22,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Punjab Kings,Gujarat Titans,bat,Gujarat Titans,3,wickets,Mohit Sharma,League
+2024,38,2024-04-23,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,9,wickets,Trent Boult,League
+2024,39,2024-04-24,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,field,Chennai Super Kings,8,wickets,Ravindra Jadeja,League
+2024,40,2024-04-25,Visakhapatnam,ACA-VDCA Cricket Stadium,Delhi Capitals,Gujarat Titans,Delhi Capitals,bat,Delhi Capitals,6,wickets,Khaleel Ahmed,League
+2024,41,2024-04-26,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,35,runs,Travis Head,League
+2024,42,2024-04-27,Mullanpur,Maharaja Yadavindra Singh International Cricket Stadium,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,8,wickets,Sunil Narine,League
+2024,43,2024-04-28,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,10,runs,Tristan Stubbs,League
+2024,44,2024-04-29,Lucknow,BRSABV Ekana Cricket Stadium,Lucknow Super Giants,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,7,wickets,Yash Thakur,League
+2024,45,2024-04-30,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Gujarat Titans,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,9,wickets,Glenn Maxwell,League
+2024,46,2024-05-01,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Chennai Super Kings,78,runs,Mustafizur Rahman,League
+2024,47,2024-05-02,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,Kolkata Knight Riders,7,wickets,Andre Russell,League
+2024,48,2024-05-03,Lucknow,BRSABV Ekana Cricket Stadium,Lucknow Super Giants,Mumbai Indians,Lucknow Super Giants,bat,Lucknow Super Giants,4,wickets,Mayank Yadav,League
+2024,49,2024-05-04,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Chennai Super Kings,7,wickets,Matheesha Pathirana,League
+2024,50,2024-05-05,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Sunrisers Hyderabad,1,run,Abhishek Sharma,League
+2024,51,2024-05-06,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,24,runs,Andre Russell,League
+2024,52,2024-05-07,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,field,Royal Challengers Bengaluru,4,wickets,Dinesh Karthik,League
+2024,53,2024-05-08,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Punjab Kings,bat,Chennai Super Kings,28,runs,Matheesha Pathirana,League
+2024,54,2024-05-09,Kolkata,Eden Gardens,Kolkata Knight Riders,Lucknow Super Giants,Kolkata Knight Riders,bat,Kolkata Knight Riders,98,runs,Andre Russell,League
+2024,55,2024-05-10,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,7,wickets,Pat Cummins,League
+2024,56,2024-05-11,Delhi,Arun Jaitley Stadium,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,Delhi Capitals,20,runs,Anrich Nortje,League
+2024,57,2024-05-12,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,Sunrisers Hyderabad,10,wickets,Heinrich Klaasen,League
+2024,58,2024-05-13,Mullanpur,Maharaja Yadavindra Singh International Cricket Stadium,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,60,runs,Lockie Ferguson,League
+2024,59,2024-05-14,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Gujarat Titans,Gujarat Titans,field,Rajasthan Royals,35,runs,Trent Boult,League
+2024,60,2024-05-18,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,Kolkata Knight Riders,18,runs,Andre Russell,League
+2024,61,2024-05-12,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,Chennai Super Kings,5,wickets,Simarjeet Singh,League
+2024,62,2024-05-12,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,field,Royal Challengers Bengaluru,47,runs,Cameron Green,League
+2024,63,2024-05-13,Ahmedabad,Narendra Modi Stadium,Kolkata Knight Riders,Gujarat Titans,,,No Result,,,,League
+2024,64,2024-05-14,Delhi,Arun Jaitley Stadium,Delhi Capitals,Lucknow Super Giants,Lucknow Super Giants,field,Delhi Capitals,19,runs,Ishant Sharma,League
+2024,65,2024-05-15,Guwahati,ACA Stadium,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,Punjab Kings,5,wickets,Sam Curran,League
+2024,66,2024-05-16,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Gujarat Titans,,,No Result,,,,League
+2024,67,2024-05-17,Mumbai,Wankhede Stadium,Mumbai Indians,Lucknow Super Giants,Mumbai Indians,field,Lucknow Super Giants,18,runs,Nicholas Pooran,League
+2024,68,2024-05-18,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,field,Royal Challengers Bengaluru,27,runs,Faf du Plessis,League
+2024,69,2024-05-19,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,Sunrisers Hyderabad,4,wickets,Abhishek Sharma,League
+2024,70,2024-05-19,Guwahati,ACA Stadium,Rajasthan Royals,Kolkata Knight Riders,,,No Result,,,,League
+2024,71,2024-05-21,Ahmedabad,Narendra Modi Stadium,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Kolkata Knight Riders,8,wickets,Mitchell Starc,Qualifier 1
+2024,72,2024-05-22,Ahmedabad,Narendra Modi Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Rajasthan Royals,field,Rajasthan Royals,4,wickets,Ravichandran Ashwin,Eliminator
+2024,73,2024-05-24,Chennai,M. A. Chidambaram Stadium,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Sunrisers Hyderabad,36,runs,Shahbaz Ahmed,Qualifier 2
+2024,74,2024-05-26,Chennai,M. A. Chidambaram Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Kolkata Knight Riders,8,wickets,Mitchell Starc,Final
+2025,1,2025-03-22,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,7,wickets,Krunal Pandya,League
+2025,2,2025-03-23,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Sunrisers Hyderabad,44,runs,Ishan Kishan,League
+2025,3,2025-03-23,Chennai,M. A. Chidambaram Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,4,wickets,Noor Ahmad,League
+2025,4,2025-03-24,Visakhapatnam,ACA-VDCA Cricket Stadium,Lucknow Super Giants,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,1,wicket,Ashutosh Sharma,League
+2025,5,2025-03-25,Ahmedabad,Narendra Modi Stadium,Punjab Kings,Gujarat Titans,Gujarat Titans,field,Punjab Kings,11,runs,Shreyas Iyer,League
+2025,6,2025-03-26,Guwahati,ACA Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,8,wickets,Quinton de Kock,League
+2025,7,2025-03-27,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,5,wickets,Shardul Thakur,League
+2025,8,2025-03-28,Chennai,M. A. Chidambaram Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,field,Royal Challengers Bengaluru,50,runs,Rajat Patidar,League
+2025,9,2025-03-29,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Mumbai Indians,Mumbai Indians,field,Gujarat Titans,36,runs,Prasidh Krishna,League
+2025,10,2025-03-30,Visakhapatnam,ACA-VDCA Cricket Stadium,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,Delhi Capitals,7,wickets,Mitchell Starc,League
+2025,11,2025-03-30,Guwahati,ACA Stadium,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,Rajasthan Royals,6,runs,Nitish Rana,League
+2025,12,2025-03-31,Mumbai,Wankhede Stadium,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,8,wickets,Ashwani Kumar,League
+2025,13,2025-04-01,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Punjab Kings,Punjab Kings,field,Punjab Kings,8,wickets,Prabhsimran Singh,League
+2025,14,2025-04-02,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,8,wickets,Mohammed Siraj,League
+2025,15,2025-04-03,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kolkata Knight Riders,80,runs,Vaibhav Arora,League
+2025,16,2025-04-04,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,field,Lucknow Super Giants,12,runs,Digvesh Rathi,League
+2025,17,2025-04-05,Chennai,M. A. Chidambaram Stadium,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,Delhi Capitals,25,runs,KL Rahul,League
+2025,18,2025-04-05,Mullanpur,Maharaja Yadavindra Singh International Cricket Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Rajasthan Royals,50,runs,Jofra Archer,League
+2025,19,2025-04-06,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,7,wickets,Mohammed Siraj,League
+2025,20,2025-04-07,Mumbai,Wankhede Stadium,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,field,Royal Challengers Bengaluru,12,runs,Rajat Patidar,League
+2025,21,2025-04-08,Kolkata,Eden Gardens,Lucknow Super Giants,Kolkata Knight Riders,Kolkata Knight Riders,field,Lucknow Super Giants,4,runs,Nicholas Pooran,League
+2025,22,2025-04-08,Mullanpur,Maharaja Yadavindra Singh International Cricket Stadium,Punjab Kings,Chennai Super Kings,Punjab Kings,bat,Punjab Kings,18,runs,Priyansh Arya,League
+2025,23,2025-04-09,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,field,Gujarat Titans,58,runs,Sai Sudharsan,League
+2025,24,2025-04-10,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,6,wickets,KL Rahul,League
+2025,25,2025-04-11,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,8,wickets,Sunil Narine,League
+2025,26,2025-04-12,Lucknow,Ekana Cricket Stadium,Gujarat Titans,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,6,wickets,Aiden Markram,League
+2025,27,2025-04-12,Hyderabad,Rajiv Gandhi International Cricket Stadium,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,Sunrisers Hyderabad,8,wickets,Abhishek Sharma,League
+2025,28,2025-04-13,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,9,wickets,Phil Salt,League
+2025,29,2025-04-13,Delhi,Arun Jaitley Stadium,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Mumbai Indians,12,runs,Karn Sharma,League
+2025,30,2025-04-14,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,5,wickets,Ravindra Jadeja,League
+2025,31,2025-04-14,Mullanpur,Maharaja Yadavindra Singh International Cricket Stadium,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,7,wickets,Rajat Patidar,League
+2025,32,2025-04-15,Visakhapatnam,ACA-VDCA Cricket Stadium,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,Delhi Capitals,Super Over,Super Over,Mitchell Starc,League
+2025,33,2025-04-15,Mumbai,Wankhede Stadium,Mumbai Indians,Gujarat Titans,Mumbai Indians,bat,Mumbai Indians,4,wickets,Karn Sharma,League
+2025,34,2025-04-16,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,field,Royal Challengers Bengaluru,5,wickets,Josh Hazlewood,League
+2025,35,2025-04-16,Kolkata,Eden Gardens,Delhi Capitals,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,7,wickets,Mohammed Siraj,League
+2025,36,2025-04-17,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Rajasthan Royals,Lucknow Super Giants,bat,Lucknow Super Giants,2,runs,Aiden Markram,League
+2025,37,2025-04-17,Mullanpur,Maharaja Yadavindra Singh International Cricket Stadium,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,7,wickets,Virat Kohli,League
+2025,38,2025-04-18,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Mumbai Indians,9,wickets,Suryakumar Yadav,League
+2025,39,2025-04-18,Kolkata,Eden Gardens,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,39,runs,Prasidh Krishna,League
+2025,40,2025-04-19,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,8,wickets,Mitchell Starc,League
+2025,41,2025-04-19,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,Mumbai Indians,7,wickets,Hardik Pandya,League
+2025,42,2025-04-20,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,11,runs,Rajat Patidar,League
+2025,43,2025-04-20,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Chennai Super Kings,5,wickets,Khaleel Ahmed,League
+2025,44,2025-04-21,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,No Result,,,,League
+2025,45,2025-04-21,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,54,runs,Hardik Pandya,League
+2025,46,2025-04-22,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,field,Royal Challengers Bengaluru,6,wickets,Phil Salt,League
+2025,47,2025-04-22,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Gujarat Titans,Gujarat Titans,field,Rajasthan Royals,8,wickets,Sai Sudharsan,League
+2025,48,2025-04-23,Delhi,Arun Jaitley Stadium,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Delhi Capitals,14,runs,KL Rahul,League
+2025,49,2025-04-23,Chennai,M. A. Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Punjab Kings,4,wickets,Shreyas Iyer,League
+2025,50,2025-04-24,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,100,runs,Tilak Varma,League
+2025,51,2025-04-24,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,38,runs,Sai Sudharsan,League
+2025,52,2025-04-25,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,field,Royal Challengers Bengaluru,2,runs,Rajat Patidar,League
+2025,53,2025-04-25,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,Kolkata Knight Riders,1,run,Sunil Narine,League
+2025,54,2025-04-26,Mullanpur,Maharaja Yadavindra Singh International Cricket Stadium,Punjab Kings,Lucknow Super Giants,Punjab Kings,bat,Punjab Kings,37,runs,Shreyas Iyer,League
+2025,55,2025-04-26,Hyderabad,Rajiv Gandhi International Cricket Stadium,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,No Result,,,,League
+2025,56,2025-04-27,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,field,Gujarat Titans,3,wickets,Prasidh Krishna,League
+2025,57,2025-05-07,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,Chennai Super Kings,2,wickets,Ravindra Jadeja,League
+2025,58,2025-05-17,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,,,No Result,,,,League
+2025,59,2025-05-18,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,Punjab Kings,10,runs,Shreyas Iyer,League
+2025,60,2025-05-18,Delhi,Arun Jaitley Stadium,Delhi Capitals,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,10,wickets,Sai Sudharsan,League
+2025,61,2025-05-19,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,6,wickets,Abhishek Sharma,League
+2025,62,2025-05-20,Delhi,Arun Jaitley Stadium,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,6,wickets,Vaibhav Suryavanshi,League
+2025,63,2025-05-21,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Mumbai Indians,6,wickets,Suryakumar Yadav,League
+2025,64,2025-05-22,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Lucknow Super Giants,Gujarat Titans,bat,Lucknow Super Giants,33,runs,Aiden Markram,League
+2025,65,2025-05-23,Lucknow,Ekana Cricket Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Sunrisers Hyderabad,42,runs,Abhishek Sharma,League
+2025,66,2025-05-24,Jaipur,Sawai Mansingh Stadium,Punjab Kings,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,6,wickets,KL Rahul,League
+2025,67,2025-05-25,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,83,runs,Ravindra Jadeja,League
+2025,68,2025-05-25,Delhi,Arun Jaitley Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,110,runs,Abhishek Sharma,League
+2025,69,2025-05-26,Jaipur,Sawai Mansingh Stadium,Mumbai Indians,Punjab Kings,Punjab Kings,field,Punjab Kings,7,wickets,Shreyas Iyer,League
+2025,70,2025-05-27,Lucknow,Ekana Cricket Stadium,Lucknow Super Giants,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,6,wickets,Jitesh Sharma,League
+2025,71,2025-05-29,Mullanpur,Maharaja Yadavindra Singh International Cricket Stadium,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,8,wickets,Suyash Sharma,Qualifier 1
+2025,72,2025-05-30,Mullanpur,Maharaja Yadavindra Singh International Cricket Stadium,Gujarat Titans,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,20,runs,Rohit Sharma,Eliminator
+2025,73,2025-06-01,Ahmedabad,Narendra Modi Stadium,Punjab Kings,Mumbai Indians,Punjab Kings,field,Punjab Kings,5,wickets,Shreyas Iyer,Qualifier 2
+2025,74,2025-06-03,Ahmedabad,Narendra Modi Stadium,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,field,Royal Challengers Bengaluru,6,runs,Krunal Pandya,Final
